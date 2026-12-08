@@ -1,0 +1,1567 @@
+{
+  "categories": [
+    {
+      "id": "lively",
+      "name": "元気・目立つ",
+      "summary": "売り場で遠くから目に入る"
+    },
+    {
+      "id": "refined",
+      "name": "上品・すっきり",
+      "summary": "落ち着いて信頼できる印象"
+    },
+    {
+      "id": "gentle",
+      "name": "やさしい・手作り感",
+      "summary": "親しみやすく、ぬくもりがある"
+    },
+    {
+      "id": "seasonal",
+      "name": "季節・行事",
+      "summary": "季節や行事に合わせて、売り場の空気を変える"
+    }
+  ],
+  "styles": [
+    {
+      "id": "sale",
+      "category": "lively",
+      "name": "セール・元気",
+      "summary": "黄色と赤の放射線で、にぎやかに目立たせる",
+      "fonts": {
+        "headline": {
+          "family": "Dela Gothic One",
+          "weight": 400
+        },
+        "catch": {
+          "family": "Dela Gothic One",
+          "weight": 400
+        },
+        "body": {
+          "family": "Noto Sans JP",
+          "weight": 700
+        },
+        "strong": {
+          "family": "Noto Sans JP",
+          "weight": 900
+        }
+      },
+      "colors": {
+        "background": "#FFD43B",
+        "pattern": "#FFE27A",
+        "main": "#E8331C",
+        "onMain": "#FFFFFF",
+        "accent": "#1E2A5A",
+        "onAccent": "#FFFFFF",
+        "text": "#1E2A5A",
+        "paper": "#FFFFFF",
+        "catch": "#1E2A5A",
+        "name": "#E8331C",
+        "footer": "#FFFFFF",
+        "shadow": "#E8B800"
+      },
+      "deco": {
+        "background": {
+          "type": "rays",
+          "cx": 105,
+          "cy": 140,
+          "count": 32
+        },
+        "outline": {
+          "color": "paper",
+          "width": 1.6
+        },
+        "badge": {
+          "shape": "burst",
+          "ring": "onMain"
+        },
+        "panel": {
+          "radius": 5,
+          "stroke": "text",
+          "strokeWidth": 0.8
+        }
+      },
+      "illustration": {
+        "mode": "original"
+      }
+    },
+    {
+      "id": "pop-art",
+      "category": "lively",
+      "name": "ポップアート",
+      "summary": "網点と太い黒ふちで、マンガのように元気に見せる",
+      "fonts": {
+        "headline": {
+          "family": "Dela Gothic One",
+          "weight": 400
+        },
+        "catch": {
+          "family": "Dela Gothic One",
+          "weight": 400
+        },
+        "body": {
+          "family": "Noto Sans JP",
+          "weight": 700
+        },
+        "strong": {
+          "family": "Noto Sans JP",
+          "weight": 900
+        }
+      },
+      "colors": {
+        "background": "#FFD83D",
+        "pattern": "#F4B400",
+        "main": "#F44336",
+        "onMain": "#FFFFFF",
+        "accent": "#2477C3",
+        "onAccent": "#FFFFFF",
+        "text": "#111111",
+        "paper": "#FFF7E8",
+        "catch": "#FFF7E8",
+        "name": "#F44336",
+        "footer": "#FFF7E8",
+        "shadow": "#E2A800"
+      },
+      "deco": {
+        "background": {
+          "type": "dots",
+          "spacing": 5.5,
+          "r": 2.2,
+          "fade": {
+            "cx": 105,
+            "cy": 140,
+            "power": 0.8
+          }
+        },
+        "outline": {
+          "color": "text",
+          "width": 1.3
+        },
+        "shadow": {
+          "color": "text",
+          "dx": 1.4,
+          "dy": 1.4
+        },
+        "badge": {
+          "shape": "burst",
+          "stroke": "text",
+          "strokeWidth": 1.2
+        },
+        "ribbon": {
+          "stroke": "text",
+          "strokeWidth": 1.2
+        },
+        "panel": {
+          "radius": 2,
+          "stroke": "text",
+          "strokeWidth": 1.2
+        }
+      },
+      "illustration": {
+        "mode": "palette",
+        "primary": "accent",
+        "secondary": "main",
+        "accent": "accent",
+        "light": "paper",
+        "shadow": "shadow"
+      }
+    },
+    {
+      "id": "retro",
+      "category": "lively",
+      "name": "昭和レトロ",
+      "summary": "クリーム色の地と赤・青緑で、なつかしく楽しく見せる",
+      "fonts": {
+        "headline": {
+          "family": "Dela Gothic One",
+          "weight": 400
+        },
+        "catch": {
+          "family": "Zen Old Mincho",
+          "weight": 900
+        },
+        "body": {
+          "family": "Noto Sans JP",
+          "weight": 700
+        },
+        "strong": {
+          "family": "Noto Sans JP",
+          "weight": 900
+        }
+      },
+      "colors": {
+        "background": "#F5E9D3",
+        "pattern": "#EDDCBC",
+        "main": "#D2402C",
+        "onMain": "#FFF8EC",
+        "accent": "#1F7A74",
+        "onAccent": "#FFF8EC",
+        "text": "#3B2A20",
+        "paper": "#FFF8EC",
+        "catch": "#1F7A74",
+        "name": "#D2402C",
+        "footer": "#FFF8EC",
+        "shadow": "#E3CCA3",
+        "sub": "#E3A82B"
+      },
+      "deco": {
+        "background": {
+          "type": "stripes",
+          "width": 7,
+          "gap": 7
+        },
+        "outline": {
+          "color": "paper",
+          "width": 1.5
+        },
+        "shadow": {
+          "color": "text",
+          "dx": 1.1,
+          "dy": 1.1
+        },
+        "badge": {
+          "shape": "circle",
+          "ring": "onMain"
+        },
+        "panel": {
+          "radius": 3,
+          "stroke": "text",
+          "strokeWidth": 0.9
+        }
+      },
+      "illustration": {
+        "mode": "palette",
+        "primary": "accent",
+        "secondary": "main",
+        "accent": "sub",
+        "light": "paper",
+        "shadow": "shadow"
+      }
+    },
+    {
+      "id": "night",
+      "category": "lively",
+      "name": "ナイト・ネオン",
+      "summary": "暗い地にネオンの色で、夜の街の看板のように光らせる",
+      "fonts": {
+        "headline": {
+          "family": "Dela Gothic One",
+          "weight": 400
+        },
+        "catch": {
+          "family": "Dela Gothic One",
+          "weight": 400
+        },
+        "body": {
+          "family": "Noto Sans JP",
+          "weight": 700
+        },
+        "strong": {
+          "family": "Noto Sans JP",
+          "weight": 900
+        }
+      },
+      "colors": {
+        "background": "#14122B",
+        "pattern": "#262150",
+        "main": "#FF3D8B",
+        "onMain": "#FFFFFF",
+        "accent": "#26E0E0",
+        "onAccent": "#14122B",
+        "text": "#F2F0FF",
+        "paper": "#211D47",
+        "catch": "#FFFFFF",
+        "name": "#26E0E0",
+        "footer": "#FFFFFF",
+        "footerText": "#14122B",
+        "shadow": "#0B0A1C",
+        "sub": "#FFE45E"
+      },
+      "deco": {
+        "background": {
+          "type": "dots",
+          "spacing": 6,
+          "r": 1.6,
+          "fade": {
+            "cx": 105,
+            "cy": 120,
+            "power": 0.6
+          }
+        },
+        "outline": {
+          "color": "background",
+          "width": 1.4
+        },
+        "shadow": {
+          "color": "main",
+          "dx": 1.3,
+          "dy": 1.3
+        },
+        "badge": {
+          "shape": "burst",
+          "stroke": "accent",
+          "strokeWidth": 0.8
+        },
+        "ribbon": {
+          "stroke": "accent",
+          "strokeWidth": 0.8
+        },
+        "panel": {
+          "radius": 4,
+          "stroke": "accent",
+          "strokeWidth": 0.8
+        }
+      },
+      "illustration": {
+        "mode": "palette",
+        "primary": "accent",
+        "secondary": "main",
+        "accent": "sub",
+        "light": "#FFFFFF",
+        "shadow": "shadow"
+      }
+    },
+    {
+      "id": "sizzle",
+      "category": "lively",
+      "name": "食欲・シズル感",
+      "summary": "赤からオレンジへの熱い色で、できたての料理のように食欲をそそる",
+      "fonts": {
+        "headline": {
+          "family": "Dela Gothic One",
+          "weight": 400
+        },
+        "catch": {
+          "family": "Dela Gothic One",
+          "weight": 400
+        },
+        "body": {
+          "family": "Noto Sans JP",
+          "weight": 700
+        },
+        "strong": {
+          "family": "Noto Sans JP",
+          "weight": 900
+        }
+      },
+      "colors": {
+        "background": "#7A1212",
+        "pattern": "#D9480F",
+        "main": "#FFD23F",
+        "onMain": "#5A0E0E",
+        "accent": "#2B0A0A",
+        "onAccent": "#FFD23F",
+        "text": "#FFFFFF",
+        "paper": "#FFF8E7",
+        "panelText": "#5A0E0E",
+        "catch": "#FFFFFF",
+        "name": "#FFD23F",
+        "footer": "#FFF8E7",
+        "footerMain": "#B3261E",
+        "footerText": "#2B0A0A",
+        "shadow": "#4A0A0A"
+      },
+      "deco": {
+        "background": {
+          "type": "gradient",
+          "from": "background",
+          "to": "pattern"
+        },
+        "outline": {
+          "color": "accent",
+          "width": 1.6
+        },
+        "shadow": {
+          "color": "accent",
+          "dx": 1.2,
+          "dy": 1.2
+        },
+        "badge": {
+          "shape": "burst",
+          "stroke": "accent",
+          "strokeWidth": 1.0
+        },
+        "panel": {
+          "radius": 4,
+          "stroke": "accent",
+          "strokeWidth": 1.0
+        }
+      },
+      "illustration": {
+        "mode": "palette",
+        "primary": "main",
+        "secondary": "#FF8A3D",
+        "accent": "#7FD1FF",
+        "light": "#FFFFFF",
+        "shadow": "shadow"
+      }
+    },
+    {
+      "id": "fresh",
+      "category": "lively",
+      "name": "新鮮・産地直送",
+      "summary": "白地に緑と赤の判子で、とれたての新鮮さを伝える",
+      "fonts": {
+        "headline": {
+          "family": "Noto Sans JP",
+          "weight": 900
+        },
+        "catch": {
+          "family": "Zen Maru Gothic",
+          "weight": 900
+        },
+        "body": {
+          "family": "Noto Sans JP",
+          "weight": 700
+        },
+        "strong": {
+          "family": "Noto Sans JP",
+          "weight": 900
+        }
+      },
+      "colors": {
+        "background": "#FFFFFF",
+        "pattern": "#EAF5E3",
+        "main": "#2E7D32",
+        "onMain": "#FFFFFF",
+        "accent": "#D32F2F",
+        "onAccent": "#FFFFFF",
+        "text": "#1E3A1E",
+        "paper": "#F5FAF1",
+        "catch": "#1E3A1E",
+        "name": "#2E7D32",
+        "footer": "#F5FAF1",
+        "shadow": "#DCEBD3",
+        "sub": "#FFC107"
+      },
+      "deco": {
+        "background": {
+          "type": "circles",
+          "circles": [
+            [
+              200,
+              18,
+              72
+            ],
+            [
+              6,
+              236,
+              58
+            ]
+          ]
+        },
+        "badge": {
+          "shape": "circle",
+          "ring": "onAccent"
+        },
+        "panel": {
+          "radius": 4,
+          "stroke": "main",
+          "strokeWidth": 0.8
+        }
+      },
+      "illustration": {
+        "mode": "palette",
+        "primary": "main",
+        "secondary": "sub",
+        "accent": "#4FC3F7",
+        "light": "paper",
+        "shadow": "shadow"
+      }
+    },
+    {
+      "id": "impact",
+      "category": "lively",
+      "name": "激安・インパクト",
+      "summary": "黄色と黒、赤の大きな文字で、安さを強く打ち出す",
+      "fonts": {
+        "headline": {
+          "family": "Dela Gothic One",
+          "weight": 400
+        },
+        "catch": {
+          "family": "Dela Gothic One",
+          "weight": 400
+        },
+        "body": {
+          "family": "Noto Sans JP",
+          "weight": 900
+        },
+        "strong": {
+          "family": "Noto Sans JP",
+          "weight": 900
+        }
+      },
+      "colors": {
+        "background": "#FFE600",
+        "pattern": "#111111",
+        "main": "#E60012",
+        "onMain": "#FFFFFF",
+        "accent": "#111111",
+        "onAccent": "#FFE600",
+        "text": "#111111",
+        "paper": "#FFFFFF",
+        "catch": "#111111",
+        "name": "#E60012",
+        "footer": "#FFFFFF",
+        "shadow": "#D9C400"
+      },
+      "deco": {
+        "background": {
+          "type": "stripes",
+          "width": 5,
+          "gap": 5,
+          "y": 0,
+          "height": 6,
+          "base": "background"
+        },
+        "outline": {
+          "color": "paper",
+          "width": 1.8
+        },
+        "shadow": {
+          "color": "accent",
+          "dx": 1.4,
+          "dy": 1.4
+        },
+        "badge": {
+          "shape": "burst",
+          "stroke": "accent",
+          "strokeWidth": 1.2
+        },
+        "ribbon": {
+          "stroke": "accent",
+          "strokeWidth": 1.2
+        },
+        "panel": {
+          "radius": 0,
+          "stroke": "accent",
+          "strokeWidth": 1.4
+        }
+      },
+      "illustration": {
+        "mode": "original"
+      }
+    },
+    {
+      "id": "minimalism",
+      "category": "refined",
+      "name": "ミニマリズム",
+      "summary": "少ない色と広い余白で、上質に静かに見せる",
+      "fonts": {
+        "headline": {
+          "family": "Zen Old Mincho",
+          "weight": 700
+        },
+        "catch": {
+          "family": "Zen Old Mincho",
+          "weight": 700
+        },
+        "body": {
+          "family": "Noto Sans JP",
+          "weight": 400
+        },
+        "strong": {
+          "family": "Noto Sans JP",
+          "weight": 700
+        }
+      },
+      "colors": {
+        "background": "#F7F7F2",
+        "pattern": "#1C1C1C",
+        "main": "#5E7F7B",
+        "onMain": "#FFFFFF",
+        "accent": "#1C1C1C",
+        "onAccent": "#F7F7F2",
+        "text": "#1C1C1C",
+        "paper": "#FFFFFF",
+        "catch": "#1C1C1C",
+        "name": "#1C1C1C",
+        "footer": "#FFFFFF",
+        "shadow": "#E6E4DB"
+      },
+      "deco": {
+        "background": {
+          "type": "frame",
+          "inset": 8,
+          "strokeWidth": 0.35
+        },
+        "badge": {
+          "shape": "circle"
+        },
+        "ribbon": {
+          "notch": 0
+        },
+        "panel": {
+          "radius": 0,
+          "stroke": "text",
+          "strokeWidth": 0.35
+        }
+      },
+      "illustration": {
+        "mode": "soften",
+        "saturation": 0.3,
+        "mix": 0.25,
+        "light": "paper",
+        "shadow": "shadow"
+      }
+    },
+    {
+      "id": "flat-design",
+      "category": "refined",
+      "name": "フラットデザイン",
+      "summary": "すっきりした色の形で、わかりやすく整理して見せる",
+      "fonts": {
+        "headline": {
+          "family": "Noto Sans JP",
+          "weight": 900
+        },
+        "catch": {
+          "family": "Noto Sans JP",
+          "weight": 900
+        },
+        "body": {
+          "family": "Noto Sans JP",
+          "weight": 700
+        },
+        "strong": {
+          "family": "Noto Sans JP",
+          "weight": 700
+        }
+      },
+      "colors": {
+        "background": "#F4F7FA",
+        "pattern": "#E2EBF4",
+        "main": "#2B6CB0",
+        "onMain": "#FFFFFF",
+        "accent": "#2E9A82",
+        "onAccent": "#FFFFFF",
+        "text": "#1F2A37",
+        "paper": "#FFFFFF",
+        "catch": "#1F2A37",
+        "name": "#2B6CB0",
+        "footer": "#FFFFFF",
+        "shadow": "#DCE4EE",
+        "sub": "#F4B942"
+      },
+      "deco": {
+        "background": {
+          "type": "circles",
+          "circles": [
+            [
+              188,
+              36,
+              58
+            ],
+            [
+              14,
+              168,
+              46
+            ],
+            [
+              196,
+              214,
+              30
+            ]
+          ]
+        },
+        "badge": {
+          "shape": "circle"
+        },
+        "ribbon": {
+          "notch": 0
+        },
+        "panel": {
+          "radius": 6
+        }
+      },
+      "illustration": {
+        "mode": "palette",
+        "primary": "main",
+        "secondary": "accent",
+        "accent": "sub",
+        "light": "paper",
+        "shadow": "shadow"
+      }
+    },
+    {
+      "id": "luxury",
+      "category": "refined",
+      "name": "高級・黒×金",
+      "summary": "黒い地に金の細い線で、特別な品として見せる",
+      "fonts": {
+        "headline": {
+          "family": "Zen Old Mincho",
+          "weight": 900
+        },
+        "catch": {
+          "family": "Zen Old Mincho",
+          "weight": 700
+        },
+        "body": {
+          "family": "Noto Sans JP",
+          "weight": 400
+        },
+        "strong": {
+          "family": "Noto Sans JP",
+          "weight": 700
+        }
+      },
+      "colors": {
+        "background": "#121212",
+        "pattern": "#B8975A",
+        "main": "#B8975A",
+        "onMain": "#121212",
+        "accent": "#2A2A2A",
+        "onAccent": "#D9C08A",
+        "text": "#F3EEE3",
+        "paper": "#1C1C1C",
+        "catch": "#F3EEE3",
+        "name": "#D9C08A",
+        "footer": "#FFFFFF",
+        "footerText": "#121212",
+        "footerMain": "#8A6D3B",
+        "shadow": "#000000"
+      },
+      "deco": {
+        "background": {
+          "type": "frame",
+          "inset": 8,
+          "strokeWidth": 0.4,
+          "double": true
+        },
+        "badge": {
+          "shape": "circle",
+          "ring": "onMain"
+        },
+        "ribbon": {
+          "notch": 0
+        },
+        "panel": {
+          "radius": 0,
+          "stroke": "main",
+          "strokeWidth": 0.4
+        }
+      },
+      "illustration": {
+        "mode": "soften",
+        "saturation": 0.55,
+        "mix": 0.08,
+        "light": "#D9C08A",
+        "shadow": "shadow"
+      }
+    },
+    {
+      "id": "clean",
+      "category": "refined",
+      "name": "清潔・信頼",
+      "summary": "白と青の澄んだ色で、清潔さと安心感を伝える（掃除・洗剤向け）",
+      "fonts": {
+        "headline": {
+          "family": "Noto Sans JP",
+          "weight": 900
+        },
+        "catch": {
+          "family": "Noto Sans JP",
+          "weight": 700
+        },
+        "body": {
+          "family": "Noto Sans JP",
+          "weight": 400
+        },
+        "strong": {
+          "family": "Noto Sans JP",
+          "weight": 700
+        }
+      },
+      "colors": {
+        "background": "#FFFFFF",
+        "pattern": "#D8ECF8",
+        "main": "#0067B1",
+        "onMain": "#FFFFFF",
+        "accent": "#007E9E",
+        "onAccent": "#FFFFFF",
+        "text": "#12304A",
+        "paper": "#FFFFFF",
+        "catch": "#12304A",
+        "name": "#0067B1",
+        "footer": "#FFFFFF",
+        "shadow": "#D6E8F3",
+        "sub": "#7FD3F7"
+      },
+      "deco": {
+        "background": {
+          "type": "gradient",
+          "from": "pattern",
+          "to": "background"
+        },
+        "badge": {
+          "shape": "circle"
+        },
+        "ribbon": {
+          "notch": 0
+        },
+        "panel": {
+          "radius": 4,
+          "stroke": "#9CC7E3",
+          "strokeWidth": 0.5
+        }
+      },
+      "illustration": {
+        "mode": "palette",
+        "primary": "main",
+        "secondary": "sub",
+        "accent": "sub",
+        "light": "paper",
+        "shadow": "shadow"
+      }
+    },
+    {
+      "id": "natural",
+      "category": "gentle",
+      "name": "ナチュラル・手書き",
+      "summary": "クラフト紙の色と手書きの文字で、やさしく伝える",
+      "fonts": {
+        "headline": {
+          "family": "Zen Maru Gothic",
+          "weight": 900
+        },
+        "catch": {
+          "family": "Klee One",
+          "weight": 600
+        },
+        "body": {
+          "family": "Zen Maru Gothic",
+          "weight": 700
+        },
+        "strong": {
+          "family": "Zen Maru Gothic",
+          "weight": 900
+        }
+      },
+      "colors": {
+        "background": "#F3EBDD",
+        "pattern": "#E6D8BF",
+        "main": "#5A8F4E",
+        "onMain": "#FFFFFF",
+        "accent": "#B9653F",
+        "onAccent": "#FFFFFF",
+        "text": "#4A3B2A",
+        "paper": "#FFFDF7",
+        "catch": "#4A3B2A",
+        "name": "#5A8F4E",
+        "footer": "#FFFDF7",
+        "shadow": "#E2D4BA",
+        "sub": "#7EA6B0"
+      },
+      "deco": {
+        "background": {
+          "type": "dots",
+          "spacing": 9,
+          "r": 1.1
+        },
+        "outline": {
+          "color": "paper",
+          "width": 1.2
+        },
+        "badge": {
+          "shape": "circle",
+          "ring": "onMain"
+        },
+        "panel": {
+          "radius": 8,
+          "stroke": "text",
+          "strokeWidth": 0.6,
+          "dash": "2 1.4"
+        }
+      },
+      "illustration": {
+        "mode": "palette",
+        "primary": "main",
+        "secondary": "accent",
+        "accent": "sub",
+        "light": "paper",
+        "shadow": "shadow"
+      }
+    },
+    {
+      "id": "pastel",
+      "category": "gentle",
+      "name": "パステル・かわいい",
+      "summary": "淡いピンクとミントで、やわらかくかわいく見せる",
+      "fonts": {
+        "headline": {
+          "family": "Mochiy Pop One",
+          "weight": 400
+        },
+        "catch": {
+          "family": "Zen Maru Gothic",
+          "weight": 900
+        },
+        "body": {
+          "family": "Zen Maru Gothic",
+          "weight": 700
+        },
+        "strong": {
+          "family": "Zen Maru Gothic",
+          "weight": 900
+        }
+      },
+      "colors": {
+        "background": "#FFF4F7",
+        "pattern": "#FFDCE7",
+        "main": "#E0507F",
+        "onMain": "#FFFFFF",
+        "accent": "#28977C",
+        "onAccent": "#FFFFFF",
+        "text": "#5B4A57",
+        "paper": "#FFFFFF",
+        "catch": "#5B4A57",
+        "name": "#E0507F",
+        "footer": "#FFFFFF",
+        "shadow": "#F6DCE4",
+        "sub": "#8EC5FF"
+      },
+      "deco": {
+        "background": {
+          "type": "dots",
+          "spacing": 11,
+          "r": 2.2
+        },
+        "outline": {
+          "color": "paper",
+          "width": 1.6
+        },
+        "badge": {
+          "shape": "burst",
+          "points": 12,
+          "ring": "onMain"
+        },
+        "panel": {
+          "radius": 10,
+          "stroke": "main",
+          "strokeWidth": 0.8
+        }
+      },
+      "illustration": {
+        "mode": "palette",
+        "primary": "accent",
+        "secondary": "main",
+        "accent": "sub",
+        "light": "paper",
+        "shadow": "shadow"
+      }
+    },
+    {
+      "id": "japanese",
+      "category": "gentle",
+      "name": "和風",
+      "summary": "和紙の色と藍・朱、青海波の模様で、落ち着いた和の趣に",
+      "fonts": {
+        "headline": {
+          "family": "Zen Old Mincho",
+          "weight": 900
+        },
+        "catch": {
+          "family": "Zen Old Mincho",
+          "weight": 700
+        },
+        "body": {
+          "family": "Noto Sans JP",
+          "weight": 700
+        },
+        "strong": {
+          "family": "Noto Sans JP",
+          "weight": 900
+        }
+      },
+      "colors": {
+        "background": "#F4EEE1",
+        "pattern": "#E3D8C0",
+        "main": "#B83A2E",
+        "onMain": "#FFFFFF",
+        "accent": "#2C3E6B",
+        "onAccent": "#FFFFFF",
+        "text": "#2B2B2B",
+        "paper": "#FFFCF5",
+        "catch": "#2C3E6B",
+        "name": "#B83A2E",
+        "footer": "#FFFCF5",
+        "shadow": "#E0D5BE",
+        "sub": "#5F8FB4"
+      },
+      "deco": {
+        "background": {
+          "type": "waves",
+          "r": 11,
+          "strokeWidth": 0.45
+        },
+        "outline": {
+          "color": "paper",
+          "width": 1.4
+        },
+        "badge": {
+          "shape": "circle",
+          "ring": "onMain"
+        },
+        "panel": {
+          "radius": 2,
+          "stroke": "accent",
+          "strokeWidth": 0.6
+        }
+      },
+      "illustration": {
+        "mode": "palette",
+        "primary": "accent",
+        "secondary": "main",
+        "accent": "sub",
+        "light": "paper",
+        "shadow": "shadow"
+      }
+    },
+    {
+      "id": "chalkboard",
+      "category": "gentle",
+      "name": "黒板・手書き",
+      "summary": "木の枠の黒板にチョークの文字で、マルシェのように温かく",
+      "fonts": {
+        "headline": {
+          "family": "Klee One",
+          "weight": 600
+        },
+        "catch": {
+          "family": "Klee One",
+          "weight": 600
+        },
+        "body": {
+          "family": "Zen Maru Gothic",
+          "weight": 700
+        },
+        "strong": {
+          "family": "Zen Maru Gothic",
+          "weight": 900
+        }
+      },
+      "colors": {
+        "background": "#2F4A3A",
+        "pattern": "#3A5A47",
+        "main": "#F6D55C",
+        "onMain": "#2F4A3A",
+        "accent": "#F49AC1",
+        "onAccent": "#2F4A3A",
+        "text": "#F4F1E8",
+        "paper": "#35523F",
+        "catch": "#F4F1E8",
+        "name": "#F6D55C",
+        "footer": "#FFFFFF",
+        "footerMain": "#2F4A3A",
+        "footerText": "#2F4A3A",
+        "shadow": "#233A2C",
+        "wood": "#8B5E3C"
+      },
+      "deco": {
+        "background": [
+          {
+            "type": "dots",
+            "spacing": 7,
+            "r": 0.45
+          },
+          {
+            "type": "frame",
+            "inset": 3.5,
+            "strokeWidth": 5,
+            "color": "wood"
+          }
+        ],
+        "badge": {
+          "shape": "circle",
+          "ring": "onMain"
+        },
+        "panel": {
+          "radius": 2,
+          "stroke": "text",
+          "strokeWidth": 0.5,
+          "dash": "2 1.6"
+        }
+      },
+      "illustration": {
+        "mode": "palette",
+        "primary": "main",
+        "secondary": "accent",
+        "accent": "#9AD0E6",
+        "light": "#FFFFFF",
+        "shadow": "shadow"
+      }
+    },
+    {
+      "id": "kids",
+      "category": "gentle",
+      "name": "キッズ・カラフル",
+      "summary": "たくさんの色の紙吹雪で、子どもが喜ぶ楽しい売り場に",
+      "fonts": {
+        "headline": {
+          "family": "Mochiy Pop One",
+          "weight": 400
+        },
+        "catch": {
+          "family": "Mochiy Pop One",
+          "weight": 400
+        },
+        "body": {
+          "family": "Zen Maru Gothic",
+          "weight": 700
+        },
+        "strong": {
+          "family": "Zen Maru Gothic",
+          "weight": 900
+        }
+      },
+      "colors": {
+        "background": "#FFFDF2",
+        "pattern": "#FFBE0B",
+        "main": "#E85A1E",
+        "onMain": "#FFFFFF",
+        "accent": "#2F6FE4",
+        "onAccent": "#FFFFFF",
+        "text": "#3D3D3D",
+        "paper": "#FFFFFF",
+        "catch": "#2F6FE4",
+        "name": "#E85A1E",
+        "footer": "#FFFFFF",
+        "shadow": "#EFE8CF",
+        "sub": "#4CC9F0"
+      },
+      "deco": {
+        "background": {
+          "type": "scatter",
+          "shape": "confetti",
+          "colors": [
+            "#FF6B35",
+            "#3A86FF",
+            "#FFBE0B",
+            "#8AC926",
+            "#FF4D9D"
+          ],
+          "count": 70,
+          "size": [
+            2.4,
+            4.2
+          ],
+          "edges": true,
+          "seed": 3
+        },
+        "outline": {
+          "color": "paper",
+          "width": 1.6
+        },
+        "badge": {
+          "shape": "burst",
+          "points": 14,
+          "ring": "onMain"
+        },
+        "panel": {
+          "radius": 10,
+          "stroke": "accent",
+          "strokeWidth": 0.8
+        }
+      },
+      "illustration": {
+        "mode": "palette",
+        "primary": "accent",
+        "secondary": "main",
+        "accent": "sub",
+        "light": "paper",
+        "shadow": "shadow"
+      }
+    },
+    {
+      "id": "spring",
+      "category": "seasonal",
+      "name": "春・桜",
+      "summary": "淡い桜色に花びらを散らして、春の売り場に",
+      "fonts": {
+        "headline": {
+          "family": "Zen Maru Gothic",
+          "weight": 900
+        },
+        "catch": {
+          "family": "Klee One",
+          "weight": 600
+        },
+        "body": {
+          "family": "Zen Maru Gothic",
+          "weight": 700
+        },
+        "strong": {
+          "family": "Zen Maru Gothic",
+          "weight": 900
+        }
+      },
+      "colors": {
+        "background": "#FFF0F3",
+        "pattern": "#F7C3D1",
+        "main": "#C93D66",
+        "onMain": "#FFFFFF",
+        "accent": "#4E8A4A",
+        "onAccent": "#FFFFFF",
+        "text": "#5A3A45",
+        "paper": "#FFFFFF",
+        "catch": "#5A3A45",
+        "name": "#C93D66",
+        "footer": "#FFFFFF",
+        "shadow": "#F5D5DE",
+        "sub": "#F7B733"
+      },
+      "deco": {
+        "background": {
+          "type": "scatter",
+          "shape": "petal",
+          "colors": [
+            "pattern",
+            "#FBD9E2",
+            "#F4AFC2"
+          ],
+          "count": 55,
+          "size": [
+            2.6,
+            5.2
+          ],
+          "edges": true,
+          "seed": 7
+        },
+        "outline": {
+          "color": "paper",
+          "width": 1.6
+        },
+        "badge": {
+          "shape": "burst",
+          "points": 10,
+          "ring": "onMain"
+        },
+        "panel": {
+          "radius": 8,
+          "stroke": "main",
+          "strokeWidth": 0.6
+        }
+      },
+      "illustration": {
+        "mode": "palette",
+        "primary": "main",
+        "secondary": "accent",
+        "accent": "#8EC5FF",
+        "light": "paper",
+        "shadow": "shadow"
+      }
+    },
+    {
+      "id": "summer",
+      "category": "seasonal",
+      "name": "夏・涼しげ",
+      "summary": "水色と白、のぼる泡で、ひんやり涼しく見せる",
+      "fonts": {
+        "headline": {
+          "family": "Dela Gothic One",
+          "weight": 400
+        },
+        "catch": {
+          "family": "Zen Maru Gothic",
+          "weight": 900
+        },
+        "body": {
+          "family": "Noto Sans JP",
+          "weight": 700
+        },
+        "strong": {
+          "family": "Noto Sans JP",
+          "weight": 900
+        }
+      },
+      "colors": {
+        "background": "#E6F6FD",
+        "pattern": "#BFE6F7",
+        "main": "#0070BB",
+        "onMain": "#FFFFFF",
+        "accent": "#00838F",
+        "onAccent": "#FFFFFF",
+        "text": "#0B3954",
+        "paper": "#FFFFFF",
+        "catch": "#0B3954",
+        "name": "#0070BB",
+        "footer": "#FFFFFF",
+        "shadow": "#C9E3EF",
+        "sub": "#FFC93C"
+      },
+      "deco": {
+        "background": {
+          "type": "dots",
+          "spacing": 10,
+          "r": 3.2,
+          "fade": {
+            "cx": 105,
+            "cy": 300,
+            "power": 1.4
+          }
+        },
+        "outline": {
+          "color": "paper",
+          "width": 1.6
+        },
+        "badge": {
+          "shape": "circle",
+          "ring": "onMain"
+        },
+        "panel": {
+          "radius": 6,
+          "stroke": "main",
+          "strokeWidth": 0.6
+        }
+      },
+      "illustration": {
+        "mode": "palette",
+        "primary": "accent",
+        "secondary": "main",
+        "accent": "#4FC3F7",
+        "light": "paper",
+        "shadow": "shadow"
+      }
+    },
+    {
+      "id": "autumn",
+      "category": "seasonal",
+      "name": "秋・実り",
+      "summary": "赤茶と金色、舞う木の葉で、実りの秋を感じさせる",
+      "fonts": {
+        "headline": {
+          "family": "Zen Old Mincho",
+          "weight": 900
+        },
+        "catch": {
+          "family": "Zen Old Mincho",
+          "weight": 700
+        },
+        "body": {
+          "family": "Noto Sans JP",
+          "weight": 700
+        },
+        "strong": {
+          "family": "Noto Sans JP",
+          "weight": 900
+        }
+      },
+      "colors": {
+        "background": "#FBF1E3",
+        "pattern": "#F0C99A",
+        "main": "#A8431C",
+        "onMain": "#FFFFFF",
+        "accent": "#6B4226",
+        "onAccent": "#FFFFFF",
+        "text": "#3E2A1C",
+        "paper": "#FFFAF2",
+        "catch": "#6B4226",
+        "name": "#A8431C",
+        "footer": "#FFFAF2",
+        "shadow": "#EAD5B7",
+        "sub": "#E0A526"
+      },
+      "deco": {
+        "background": {
+          "type": "scatter",
+          "shape": "leaf",
+          "colors": [
+            "pattern",
+            "#EBB98A",
+            "#E8A86E",
+            "#F3D9B8"
+          ],
+          "count": 50,
+          "size": [
+            3,
+            6.5
+          ],
+          "edges": true,
+          "seed": 11
+        },
+        "outline": {
+          "color": "paper",
+          "width": 1.4
+        },
+        "badge": {
+          "shape": "circle",
+          "ring": "onMain"
+        },
+        "panel": {
+          "radius": 3,
+          "stroke": "accent",
+          "strokeWidth": 0.6
+        }
+      },
+      "illustration": {
+        "mode": "palette",
+        "primary": "main",
+        "secondary": "sub",
+        "accent": "#8DA9B4",
+        "light": "paper",
+        "shadow": "shadow"
+      }
+    },
+    {
+      "id": "winter",
+      "category": "seasonal",
+      "name": "冬・ギフト",
+      "summary": "深い緑に赤と金、降る雪で、冬の贈り物の売り場に",
+      "fonts": {
+        "headline": {
+          "family": "Zen Old Mincho",
+          "weight": 900
+        },
+        "catch": {
+          "family": "Zen Old Mincho",
+          "weight": 700
+        },
+        "body": {
+          "family": "Noto Sans JP",
+          "weight": 700
+        },
+        "strong": {
+          "family": "Noto Sans JP",
+          "weight": 900
+        }
+      },
+      "colors": {
+        "background": "#1F4D3A",
+        "pattern": "#E8F1EC",
+        "main": "#C8102E",
+        "onMain": "#FFFFFF",
+        "accent": "#D4AF37",
+        "onAccent": "#1F2A20",
+        "text": "#FFFFFF",
+        "paper": "#183F2F",
+        "catch": "#FFFFFF",
+        "name": "#F2D27A",
+        "footer": "#FFFFFF",
+        "footerMain": "#C8102E",
+        "footerText": "#1F4D3A",
+        "shadow": "#123024"
+      },
+      "deco": {
+        "background": {
+          "type": "scatter",
+          "shape": "snow",
+          "colors": [
+            "pattern",
+            "#B9D3C6"
+          ],
+          "count": 90,
+          "size": [
+            0.5,
+            1.5
+          ],
+          "seed": 5
+        },
+        "outline": {
+          "color": "background",
+          "width": 1.2
+        },
+        "badge": {
+          "shape": "circle",
+          "ring": "accent"
+        },
+        "panel": {
+          "radius": 4,
+          "stroke": "accent",
+          "strokeWidth": 0.6
+        }
+      },
+      "illustration": {
+        "mode": "palette",
+        "primary": "main",
+        "secondary": "#FFFFFF",
+        "accent": "#9AD0E6",
+        "light": "#FFFFFF",
+        "shadow": "shadow"
+      }
+    },
+    {
+      "id": "new-year",
+      "category": "seasonal",
+      "name": "お正月・祝い",
+      "summary": "赤と金の放射線と二重の金の枠で、おめでたく華やかに",
+      "fonts": {
+        "headline": {
+          "family": "Zen Old Mincho",
+          "weight": 900
+        },
+        "catch": {
+          "family": "Zen Old Mincho",
+          "weight": 900
+        },
+        "body": {
+          "family": "Noto Sans JP",
+          "weight": 700
+        },
+        "strong": {
+          "family": "Noto Sans JP",
+          "weight": 900
+        }
+      },
+      "colors": {
+        "background": "#B71C1C",
+        "pattern": "#C62828",
+        "main": "#D4AF37",
+        "onMain": "#3A0A0A",
+        "accent": "#3A0A0A",
+        "onAccent": "#F2D27A",
+        "text": "#FFF6E5",
+        "paper": "#FFF6E5",
+        "panelText": "#5A1010",
+        "catch": "#FFF6E5",
+        "name": "#F2D27A",
+        "footer": "#FFF6E5",
+        "footerMain": "#B71C1C",
+        "footerText": "#3A0A0A",
+        "shadow": "#8E1414",
+        "gold": "#D4AF37"
+      },
+      "deco": {
+        "background": [
+          {
+            "type": "rays",
+            "cx": 105,
+            "cy": 120,
+            "count": 28
+          },
+          {
+            "type": "frame",
+            "inset": 6,
+            "strokeWidth": 0.8,
+            "double": true,
+            "color": "gold"
+          }
+        ],
+        "outline": {
+          "color": "accent",
+          "width": 1.4
+        },
+        "badge": {
+          "shape": "circle",
+          "ring": "onMain"
+        },
+        "ribbon": {
+          "notch": 0
+        },
+        "panel": {
+          "radius": 0,
+          "stroke": "main",
+          "strokeWidth": 0.8
+        }
+      },
+      "illustration": {
+        "mode": "palette",
+        "primary": "main",
+        "secondary": "#FFF6E5",
+        "accent": "#9AD0E6",
+        "light": "#FFFFFF",
+        "shadow": "shadow"
+      }
+    }
+  ]
+}

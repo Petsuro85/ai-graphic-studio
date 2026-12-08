@@ -1,0 +1,46 @@
+# テンプレート本体だけを管理する。利用者が作った作品フォルダ・素材など、ここにないものはすべて対象外
+/*
+!/.gitignore
+!/README.md
+!/LICENSE
+!/THIRD_PARTY_LICENSES.md
+!/AGENTS.md
+!/CLAUDE.md
+!/PROMPT_TEMPLATE.md
+!/package.json
+!/package-lock.json
+!/_project_template/
+!/common_assets/
+!/fonts/
+!/components/
+!/tools/
+!/docs/
+!/styles/
+!/clients/
+!/.claude/
+!/CHANGELOG.md
+
+# テンプレート開発の記録（計画書・引き継ぎ書・検証資料・メモ）は手元だけに置き、記録しない
+# （template_plan.md・enhancement_plan.md・svg_template_handoff.md・art_workflow_plan.md・art_handoff.md・reference/・memo.md など）
+
+# 見本帳（styles/samples.html と styles/samples/*.jpg）は配布物なので記録する。
+# 作り直す（node tools/samples.mjs）と画像が書き換わるので、スタイル・型を変えたときだけ作り直してまとめて記録する
+
+# 取引先ごとの表示基準は業務の資料なので記録しない（説明とひな形だけ残す）
+/clients/*
+!/clients/README.md
+!/clients/_template/
+
+# 作品の中で道具が作るもの（作品フォルダはそもそも対象外だが、念のため）
+**/export/
+**/review/
+**/design.svg
+
+# 道具の部品（npm install で入る）
+node_modules/
+
+# OS・アプリが勝手に作るファイル
+.DS_Store
+Thumbs.db
+desktop.ini
+.claude/settings.local.json

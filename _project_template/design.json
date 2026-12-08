@@ -1,0 +1,19 @@
+{
+  "title": "",
+  "format": {},
+  "client": null,
+  "product": {
+    "name": "",
+    "subName": "",
+    "catch": "",
+    "banner": "",
+    "badge": "",
+    "features": [],
+    "price": { "amount": 0, "taxIncluded": true, "unit": "" },
+    "notes": []
+  },
+  "store": { "message": "", "seller": "販売元" },
+  "images": {
+    "product": ""
+  }
+}

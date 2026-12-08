@@ -1,0 +1,37 @@
+{
+  "name": "ai-graphic-studio",
+  "version": "1.13.1",
+  "private": true,
+  "license": "MIT",
+  "description": "静止画（POP・フリップ）の組み立て・検査・書き出しの道具（npm install で入る）",
+  "type": "module",
+  "scripts": {
+    "new": "node tools/new_work.mjs",
+    "compose": "node tools/compose.mjs",
+    "build": "node tools/build.mjs",
+    "export": "node tools/export.mjs",
+    "complete": "node tools/complete.mjs",
+    "choice": "node tools/style_choice.mjs",
+    "samples": "node tools/samples.mjs",
+    "approve": "node tools/approve.mjs",
+    "catalog": "node tools/catalog.mjs",
+    "palette": "node tools/palette.mjs",
+    "test": "node tools/test.mjs",
+    "index": "node tools/works_index.mjs",
+    "visual": "node tools/visual_diff.mjs",
+    "assets": "node tools/assets_index.mjs",
+    "outline": "node tools/outline.mjs",
+    "split": "node tools/split_svg.mjs"
+  },
+  "dependencies": {
+    "culori": "4.0.2",
+    "d3-delaunay": "6.0.4",
+    "opentype.js": "2.0.0",
+    "paper": "0.17.0",
+    "perfect-freehand": "1.2.3",
+    "puppeteer-core": "^25.16.0",
+    "roughjs": "4.6.6",
+    "simplex-noise": "4.0.3",
+    "wawoff2": "2.0.1"
+  }
+}

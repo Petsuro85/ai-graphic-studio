@@ -1,0 +1,24 @@
+{
+  "note": "自由構成で使う表現の手法。注文書の「使ってほしい表現の手法」で2〜3個選ぶ。how は使う部品（docs/parts.md）、caution は気をつけること。AI は node tools/catalog.mjs techniques で名前と説明だけを読む",
+  "techniques": [
+    { "id": "split", "name": "スプリット構図", "en": "Split composition", "summary": "紙面を斜めや曲線で2つに分け、違いを世界ごと見せる", "how": "custom の path で境目の形を描き、両側を別の色・模様で塗る。絵を境目で分けるときは、使う前・後の絵を重ねて置き、片方に clip（d に境目の形）を付ける", "caution": "境目をまたぐ文字には台紙か縁取りを付ける。斜め・曲線の境目で絵を分けるときは clip の d を使う。使う前・後の絵は素材の状態を変えない" },
+    { "id": "oversized-type", "name": "オーバーサイズ・タイポグラフィ", "en": "Oversized typography", "summary": "主役の言葉を紙面いっぱいの大きさにして、文字そのものを絵にする", "how": "text の size を大きく、box を紙面の幅いっぱいに。rotate で少し傾けると勢いが出る", "caution": "読む順番が崩れないよう、ほかの文字は小さく絞る" },
+    { "id": "halftone", "name": "ハーフトーン（網点）", "en": "Halftone", "summary": "大小の点で濃淡をつくる、印刷物らしい質感", "how": "dots の fade、または custom の pattern で点を並べる", "caution": "点が小さすぎると印刷でつぶれる（A4 で直径 0.3mm 以上）" },
+    { "id": "liquid", "name": "リキッド背景", "en": "Liquid / blob shapes", "summary": "流れる液体のような色の塊を重ね、にぎやかで楽しい空気をつくる", "how": "blobs を色ごとに2〜3回重ねる（seed を変える）。place: edges で中央の文字を避ける", "caution": "文字の下に塊がかかるときは、文字に縁取りか台紙を付ける" },
+    { "id": "pop-out", "name": "はみ出し", "en": "Pop-out / breaking the frame", "summary": "絵や写真が枠からはみ出して、手前に飛び出して見える", "how": "枠（rect）の上の層に、枠より大きい illustration・image を重ねる。clip で枠の中だけ切り抜く部分と組み合わせる", "caution": "背景を消した画像が要る。なければ仮画像で進め、利用者に用意してもらう" },
+    { "id": "collage", "name": "コラージュ", "en": "Collage", "summary": "切り抜いた紙・写真・文字を貼り重ねたような、手作りの勢い", "how": "rotate で少しずつ傾けた rect・illustration・text を重ねる。filter の feDropShadow で紙の影", "caution": "傾けすぎると読みにくい（文字は ±8 度まで）" },
+    { "id": "sticker", "name": "ステッカー風", "en": "Sticker style", "summary": "白いふちで囲んだ絵や言葉を、シールのように貼る", "how": "badge や illustration の後ろに、少し大きい白い形を置く。rotate で少し傾ける", "caution": "白いふちが背景の白と同化しないよう、背景に色を敷く" },
+    { "id": "diagonal-band", "name": "斜めの帯", "en": "Diagonal band", "summary": "紙面を横切る斜めの帯で、スピード感と区切りをつくる", "how": "rect に rotate を付けて紙面より長く置く。帯の上の text にも同じ rotate", "caution": "帯の文字が紙の端から5mm以内に入らないようにする" },
+    { "id": "duotone", "name": "二色刷り風", "en": "Duotone", "summary": "2色だけでまとめ、写真や絵を版画のように見せる", "how": "colors を2色にしぼり、illustration の colors で全部の色を2色のどちらかにする。写真は filter の feColorMatrix", "caution": "商品の実物の色（fixed）は変えない。二色にするのは背景や飾りだけにする" },
+    { "id": "sunburst", "name": "放射", "en": "Sunburst", "summary": "中心から広がる光の筋で、主役に視線を集める", "how": "rays（中心を主役の位置に）。radialGradient で中心を明るく", "caution": "筋の色と文字の色の差を確かめる" },
+    { "id": "grain", "name": "ざらつき・かすれ", "en": "Grain texture", "summary": "紙のざらつきやインクのかすれで、手刷りの温かみを出す", "how": "custom の filter（feTurbulence と feColorMatrix）を背景の上に薄く重ねる", "caution": "文字の上にはかけない。PDF では画像として扱われることがある" },
+    { "id": "isometric", "name": "アイソメトリック", "en": "Isometric", "summary": "斜め上から見た立体の図で、商品の使い方や仕組みを見せる", "how": "custom の polygon で 30 度の面を組む", "caution": "描き込みすぎると小さく印刷したときにつぶれる" },
+    { "id": "big-number", "name": "数字を主役に", "en": "Hero number", "summary": "いちばん伝えたい数字を、紙面の主役の大きさで見せる", "how": "number（bind は product.highlight）。根拠は注意書きに", "caution": "数字の根拠を注意書きに書く" },
+    { "id": "swiss-grid", "name": "スイス・グリッド", "en": "Swiss grid", "summary": "見えない方眼に文字と絵を揃え、整然として信頼できる紙面にする", "how": "紙面を 6〜12 列に割り、すべての box の左端と上端を列・行の線に合わせる。text は align: left、細い rect の罫線で区切る。色は地＋文字＋差し色1つ", "caution": "飾りを足すと崩れる。揃えたうえで、主役だけを大きくして強弱を付ける" },
+    { "id": "misregister", "name": "版ずれ（リゾグラフ風）", "en": "Misregistration / risograph", "summary": "色版が少しずれて重なったような、手刷りの印刷物らしいにぎやかさ", "how": "同じ形の custom や illustration を2色で2つ置き、片方を 1〜3mm ずらして opacity 0.8〜0.9 で重ねる。ざらつき（grain）と組み合わせてもよい", "caution": "文字はずらさない（読みにくく、検査で重なりとして止まる）。ずらすのは絵・飾りだけ。商品の実物の色（fixed）の絵はずらさない" },
+    { "id": "memphis", "name": "メンフィス柄", "en": "Memphis pattern", "summary": "波線・ジグザグ・三角・丸を散らした、80年代風の明るくにぎやかな柄", "how": "custom で波線・ジグザグ・三角・小円・斜線入りの四角を、大小と向きを変えて直接並べる（pattern は使わない）。scatter の confetti を足してもよい。紙面のふちに寄せる", "caution": "柄は文字の下に入れない。色は 3〜4 色にしぼり、黒の細線で締める" },
+    { "id": "art-deco", "name": "アール・デコ装飾", "en": "Art Deco ornament", "summary": "左右対称の細い線・扇形・段々の飾りで、格調と華やかさを出す", "how": "custom で扇形・段々の枠・平行な細線を左右対称に描く。黒×金や紺×金で、文字は中央揃えの細い書体", "caution": "線が細すぎると印刷でかすれる（A4 で 0.2mm 以上）。飾りは枠と見出しまわりに限る" },
+    { "id": "bauhaus", "name": "幾何学図形（バウハウス）", "en": "Bauhaus geometry", "summary": "円・三角・四角を原色で大胆に組み、図形そのものを構図にする", "how": "circle・rect・custom の三角を、紙面からはみ出す大きさで2〜4個置く。赤・青・黄＋黒のように色をしぼり、文字は図形の間の空きに置く", "caution": "図形を飾りとして散らすと効かない。大きさに差を付け、主役への視線の流れを図形で作る" },
+    { "id": "hand-drawn", "name": "手描きの線", "en": "Hand-drawn lines", "summary": "枠・囲み・帯・矢印を、鉛筆やマーカーで描いたような揺れる線にして、手作りの温かさと「店の人が書いた」感じを出す", "how": "rect・circle・arrow・ribbon・badge と文字の台紙（panel）に sketch を付ける（docs/parts.md）。価格の囲みは fill なしの circle に sketch: \"marker\"、帯やバッジは sketch に outline（縁の色）と hatch（中の斜線の色）。下線・絵など自由な形は生成スクリプトの gen.sketch（docs/art_create.md）", "caution": "全部の形に同じ強さで使わない。主役の囲み・帯など2〜4か所に絞る。文字そのものは手描きにならない（書体は Klee One などの手書き風を選ぶ）。白い台紙は outline を書く" }
+  ]
+}

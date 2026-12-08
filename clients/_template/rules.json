@@ -1,0 +1,7 @@
+{
+  "name": "取引先の名前",
+  "ngWords": [],
+  "required": [],
+  "minTextPt": null,
+  "note": "rules.md に基準の要約。ここには機械で確かめられる部分だけを書く"
+}

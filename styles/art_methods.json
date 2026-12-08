@@ -1,0 +1,29 @@
+{
+  "note": "アート作品の「描き方（技法）」の一覧。作品の design.json の design.methods に id を記録し、tools/art_recent.mjs で直近の作品と続いていないかを確かめる。作風（art_styles.json）は借りる原理、こちらは画面で実際に使った描き方",
+  "methods": [
+    { "id": "halftone", "name": "網点の濃淡", "summary": "点の大きさ・密度で明暗や形を描く（gen.screen.dots）" },
+    { "id": "line-ribbon", "name": "線の束・帯", "summary": "細い線を何百本も束ね、うねる帯や面にする" },
+    { "id": "contour", "name": "等高線・地図の線", "summary": "等高線・測量線・地図記号で形や地形を描く" },
+    { "id": "weave", "name": "織り・格子", "summary": "縦横の帯・格子・ほどける織り目で見せる" },
+    { "id": "photo-collage", "name": "写真の切り貼り", "summary": "写真素材を切り抜き・重ね・継ぎ合わせる" },
+    { "id": "flat-figures", "name": "平塗りの人物", "summary": "輪郭線のない平塗りの人物やキャラクターで場面を作る" },
+    { "id": "geometric-primitives", "name": "単純図形の構成", "summary": "円・三角・四角などの単純な形の組み合わせで組み立てる" },
+    { "id": "big-type", "name": "文字が主役", "summary": "巨大な文字・文字の変形そのものを絵にする" },
+    { "id": "scatter", "name": "粒の散布・飛散", "summary": "粒・破片を散らし、崩れる・集まる・飛ぶ動きを見せる" },
+    { "id": "paper-layers", "name": "紙の層・切り絵", "summary": "紙を重ねた段差・切り口・落ち影で奥行きを作る" },
+    { "id": "gradient-light", "name": "光とグラデーション", "summary": "なめらかな階調・発光・ぼかしで空気や光を描く" },
+    { "id": "woodblock", "name": "版画の線と面", "summary": "木版・浮世絵のような輪郭線と平らな色面、刷りのずれ" },
+    { "id": "pattern-repeat", "name": "文様の反復", "summary": "同じ単位の文様を敷き詰め、変化させる" },
+    { "id": "negative-space", "name": "大きな余白", "summary": "広い余白に小さな主役を一つだけ置く" },
+    { "id": "interference", "name": "干渉縞・錯視", "summary": "細い縞の重なりで振動・モアレ・錯視を起こす" },
+    { "id": "hand-texture", "name": "手描きの質感", "summary": "筆・クレヨン・かすれなど、手で描いた跡を見せる" },
+    { "id": "brush-ink", "name": "筆の線", "summary": "入り・抜き・太さの変化がある筆の線（gen.brush）で、枝・人・文字の骨組みを描く" },
+    { "id": "noise-flow", "name": "流れと散らし", "summary": "ノイズの流れ（gen.noise）で、しぶき・煙・群れ・輪郭の揺れに向きと粗密を付ける" },
+    { "id": "photo-stipple", "name": "写真から点描", "summary": "利用者の写真の暗さから点描を作る（gen.stipple）。素材の形と明暗をそのまま絵にする" },
+    { "id": "paper-texture", "name": "紙の質感", "summary": "紙の繊維・ムラ・かすれの画像（gen.texture）を重ね、刷った紙の手触りを出す" },
+    { "id": "photo-shape", "name": "写真から形を取る", "summary": "利用者の写真の色で部位に分けて形にし（gen.photo）、平塗り・網点・線で描き直す。人物などの有機的な形が自然になる" },
+    { "id": "field-shape", "name": "場で形を作る", "summary": "部品をなめらかに溶け合わせる・等高線や波紋を取り出す（gen.field）" },
+    { "id": "line-screen", "name": "線の網", "summary": "太さの変わる平行線で明暗を描く（gen.screen.lines）。版画・紙幣の彫りのような陰影" },
+    { "id": "overprint", "name": "版ずれと重ね刷り", "summary": "色ごとの版を乗算で重ね、少しずらす（gen.screen.plate）。重なりで色が増える" }
+  ]
+}

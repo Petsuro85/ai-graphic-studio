@@ -1,0 +1,7 @@
+{
+  "store": { "message": "サンプルのお店\nサンプルストア", "seller": "販売元" },
+  "logos": [
+    { "key": "storeLogo", "file": "brand/sample_store_logo.svg", "label": "店のロゴ（架空の見本）", "source": "テンプレート付属" },
+    { "key": "companyLogo", "file": "brand/sample_company_logo.svg", "label": "会社のロゴ（架空の見本）", "source": "テンプレート付属" }
+  ]
+}

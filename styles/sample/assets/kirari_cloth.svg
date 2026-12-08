@@ -1,0 +1,146 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 200" data-roles='{"布1":{"default":"#3FB6E8","slot":"primary"},"布1_模様":{"default":"#2A9FD6","slot":"primary","shade":-0.1},"布2":{"default":"#FF8FB1","slot":"secondary"},"布2_模様":{"default":"#F2759C","slot":"secondary","shade":-0.08},"水":{"default":"#2F8FE0","slot":"accent"},"光":{"default":"#FFFFFF","slot":"light"},"影":{"default":"#E8B800","slot":"shadow"}}'>
+  <title>キラリクロス（2枚組）</title>
+  <g id="影"><ellipse cx="150" cy="182" rx="118" ry="11" data-fill="影"/></g>
+  <g id="布_ピンク" transform="translate(118 98) rotate(-10)">
+    <rect x="-75" y="-48" width="150" height="96" rx="12" data-fill="布2"/>
+    <g id="布_ピンク_模様">
+      <rect x="-62" y="-38" width="9" height="9" rx="2" data-fill="布2_模様"/>
+      <rect x="-62" y="-25" width="9" height="9" rx="2" data-fill="布2_模様"/>
+      <rect x="-62" y="-12" width="9" height="9" rx="2" data-fill="布2_模様"/>
+      <rect x="-62" y="1" width="9" height="9" rx="2" data-fill="布2_模様"/>
+      <rect x="-62" y="14" width="9" height="9" rx="2" data-fill="布2_模様"/>
+      <rect x="-62" y="27" width="9" height="9" rx="2" data-fill="布2_模様"/>
+      <rect x="-49" y="-38" width="9" height="9" rx="2" data-fill="布2_模様"/>
+      <rect x="-49" y="-25" width="9" height="9" rx="2" data-fill="布2_模様"/>
+      <rect x="-49" y="-12" width="9" height="9" rx="2" data-fill="布2_模様"/>
+      <rect x="-49" y="1" width="9" height="9" rx="2" data-fill="布2_模様"/>
+      <rect x="-49" y="14" width="9" height="9" rx="2" data-fill="布2_模様"/>
+      <rect x="-49" y="27" width="9" height="9" rx="2" data-fill="布2_模様"/>
+      <rect x="-36" y="-38" width="9" height="9" rx="2" data-fill="布2_模様"/>
+      <rect x="-36" y="-25" width="9" height="9" rx="2" data-fill="布2_模様"/>
+      <rect x="-36" y="-12" width="9" height="9" rx="2" data-fill="布2_模様"/>
+      <rect x="-36" y="1" width="9" height="9" rx="2" data-fill="布2_模様"/>
+      <rect x="-36" y="14" width="9" height="9" rx="2" data-fill="布2_模様"/>
+      <rect x="-36" y="27" width="9" height="9" rx="2" data-fill="布2_模様"/>
+      <rect x="-23" y="-38" width="9" height="9" rx="2" data-fill="布2_模様"/>
+      <rect x="-23" y="-25" width="9" height="9" rx="2" data-fill="布2_模様"/>
+      <rect x="-23" y="-12" width="9" height="9" rx="2" data-fill="布2_模様"/>
+      <rect x="-23" y="1" width="9" height="9" rx="2" data-fill="布2_模様"/>
+      <rect x="-23" y="14" width="9" height="9" rx="2" data-fill="布2_模様"/>
+      <rect x="-23" y="27" width="9" height="9" rx="2" data-fill="布2_模様"/>
+      <rect x="-10" y="-38" width="9" height="9" rx="2" data-fill="布2_模様"/>
+      <rect x="-10" y="-25" width="9" height="9" rx="2" data-fill="布2_模様"/>
+      <rect x="-10" y="-12" width="9" height="9" rx="2" data-fill="布2_模様"/>
+      <rect x="-10" y="1" width="9" height="9" rx="2" data-fill="布2_模様"/>
+      <rect x="-10" y="14" width="9" height="9" rx="2" data-fill="布2_模様"/>
+      <rect x="-10" y="27" width="9" height="9" rx="2" data-fill="布2_模様"/>
+      <rect x="3" y="-38" width="9" height="9" rx="2" data-fill="布2_模様"/>
+      <rect x="3" y="-25" width="9" height="9" rx="2" data-fill="布2_模様"/>
+      <rect x="3" y="-12" width="9" height="9" rx="2" data-fill="布2_模様"/>
+      <rect x="3" y="1" width="9" height="9" rx="2" data-fill="布2_模様"/>
+      <rect x="3" y="14" width="9" height="9" rx="2" data-fill="布2_模様"/>
+      <rect x="3" y="27" width="9" height="9" rx="2" data-fill="布2_模様"/>
+      <rect x="16" y="-38" width="9" height="9" rx="2" data-fill="布2_模様"/>
+      <rect x="16" y="-25" width="9" height="9" rx="2" data-fill="布2_模様"/>
+      <rect x="16" y="-12" width="9" height="9" rx="2" data-fill="布2_模様"/>
+      <rect x="16" y="1" width="9" height="9" rx="2" data-fill="布2_模様"/>
+      <rect x="16" y="14" width="9" height="9" rx="2" data-fill="布2_模様"/>
+      <rect x="16" y="27" width="9" height="9" rx="2" data-fill="布2_模様"/>
+      <rect x="29" y="-38" width="9" height="9" rx="2" data-fill="布2_模様"/>
+      <rect x="29" y="-25" width="9" height="9" rx="2" data-fill="布2_模様"/>
+      <rect x="29" y="-12" width="9" height="9" rx="2" data-fill="布2_模様"/>
+      <rect x="29" y="1" width="9" height="9" rx="2" data-fill="布2_模様"/>
+      <rect x="29" y="14" width="9" height="9" rx="2" data-fill="布2_模様"/>
+      <rect x="29" y="27" width="9" height="9" rx="2" data-fill="布2_模様"/>
+      <rect x="42" y="-38" width="9" height="9" rx="2" data-fill="布2_模様"/>
+      <rect x="42" y="-25" width="9" height="9" rx="2" data-fill="布2_模様"/>
+      <rect x="42" y="-12" width="9" height="9" rx="2" data-fill="布2_模様"/>
+      <rect x="42" y="1" width="9" height="9" rx="2" data-fill="布2_模様"/>
+      <rect x="42" y="14" width="9" height="9" rx="2" data-fill="布2_模様"/>
+      <rect x="42" y="27" width="9" height="9" rx="2" data-fill="布2_模様"/>
+      <rect x="55" y="-38" width="9" height="9" rx="2" data-fill="布2_模様"/>
+      <rect x="55" y="-25" width="9" height="9" rx="2" data-fill="布2_模様"/>
+      <rect x="55" y="-12" width="9" height="9" rx="2" data-fill="布2_模様"/>
+      <rect x="55" y="1" width="9" height="9" rx="2" data-fill="布2_模様"/>
+      <rect x="55" y="14" width="9" height="9" rx="2" data-fill="布2_模様"/>
+      <rect x="55" y="27" width="9" height="9" rx="2" data-fill="布2_模様"/>
+    </g>
+  </g>
+  <g id="布_青" transform="translate(180 120) rotate(7)">
+    <rect x="-75" y="-48" width="150" height="96" rx="12" data-fill="布1"/>
+    <g id="布_青_模様">
+      <rect x="-62" y="-38" width="9" height="9" rx="2" data-fill="布1_模様"/>
+      <rect x="-62" y="-25" width="9" height="9" rx="2" data-fill="布1_模様"/>
+      <rect x="-62" y="-12" width="9" height="9" rx="2" data-fill="布1_模様"/>
+      <rect x="-62" y="1" width="9" height="9" rx="2" data-fill="布1_模様"/>
+      <rect x="-62" y="14" width="9" height="9" rx="2" data-fill="布1_模様"/>
+      <rect x="-62" y="27" width="9" height="9" rx="2" data-fill="布1_模様"/>
+      <rect x="-49" y="-38" width="9" height="9" rx="2" data-fill="布1_模様"/>
+      <rect x="-49" y="-25" width="9" height="9" rx="2" data-fill="布1_模様"/>
+      <rect x="-49" y="-12" width="9" height="9" rx="2" data-fill="布1_模様"/>
+      <rect x="-49" y="1" width="9" height="9" rx="2" data-fill="布1_模様"/>
+      <rect x="-49" y="14" width="9" height="9" rx="2" data-fill="布1_模様"/>
+      <rect x="-49" y="27" width="9" height="9" rx="2" data-fill="布1_模様"/>
+      <rect x="-36" y="-38" width="9" height="9" rx="2" data-fill="布1_模様"/>
+      <rect x="-36" y="-25" width="9" height="9" rx="2" data-fill="布1_模様"/>
+      <rect x="-36" y="-12" width="9" height="9" rx="2" data-fill="布1_模様"/>
+      <rect x="-36" y="1" width="9" height="9" rx="2" data-fill="布1_模様"/>
+      <rect x="-36" y="14" width="9" height="9" rx="2" data-fill="布1_模様"/>
+      <rect x="-36" y="27" width="9" height="9" rx="2" data-fill="布1_模様"/>
+      <rect x="-23" y="-38" width="9" height="9" rx="2" data-fill="布1_模様"/>
+      <rect x="-23" y="-25" width="9" height="9" rx="2" data-fill="布1_模様"/>
+      <rect x="-23" y="-12" width="9" height="9" rx="2" data-fill="布1_模様"/>
+      <rect x="-23" y="1" width="9" height="9" rx="2" data-fill="布1_模様"/>
+      <rect x="-23" y="14" width="9" height="9" rx="2" data-fill="布1_模様"/>
+      <rect x="-23" y="27" width="9" height="9" rx="2" data-fill="布1_模様"/>
+      <rect x="-10" y="-38" width="9" height="9" rx="2" data-fill="布1_模様"/>
+      <rect x="-10" y="-25" width="9" height="9" rx="2" data-fill="布1_模様"/>
+      <rect x="-10" y="-12" width="9" height="9" rx="2" data-fill="布1_模様"/>
+      <rect x="-10" y="1" width="9" height="9" rx="2" data-fill="布1_模様"/>
+      <rect x="-10" y="14" width="9" height="9" rx="2" data-fill="布1_模様"/>
+      <rect x="-10" y="27" width="9" height="9" rx="2" data-fill="布1_模様"/>
+      <rect x="3" y="-38" width="9" height="9" rx="2" data-fill="布1_模様"/>
+      <rect x="3" y="-25" width="9" height="9" rx="2" data-fill="布1_模様"/>
+      <rect x="3" y="-12" width="9" height="9" rx="2" data-fill="布1_模様"/>
+      <rect x="3" y="1" width="9" height="9" rx="2" data-fill="布1_模様"/>
+      <rect x="3" y="14" width="9" height="9" rx="2" data-fill="布1_模様"/>
+      <rect x="3" y="27" width="9" height="9" rx="2" data-fill="布1_模様"/>
+      <rect x="16" y="-38" width="9" height="9" rx="2" data-fill="布1_模様"/>
+      <rect x="16" y="-25" width="9" height="9" rx="2" data-fill="布1_模様"/>
+      <rect x="16" y="-12" width="9" height="9" rx="2" data-fill="布1_模様"/>
+      <rect x="16" y="1" width="9" height="9" rx="2" data-fill="布1_模様"/>
+      <rect x="16" y="14" width="9" height="9" rx="2" data-fill="布1_模様"/>
+      <rect x="16" y="27" width="9" height="9" rx="2" data-fill="布1_模様"/>
+      <rect x="29" y="-38" width="9" height="9" rx="2" data-fill="布1_模様"/>
+      <rect x="29" y="-25" width="9" height="9" rx="2" data-fill="布1_模様"/>
+      <rect x="29" y="-12" width="9" height="9" rx="2" data-fill="布1_模様"/>
+      <rect x="29" y="1" width="9" height="9" rx="2" data-fill="布1_模様"/>
+      <rect x="29" y="14" width="9" height="9" rx="2" data-fill="布1_模様"/>
+      <rect x="29" y="27" width="9" height="9" rx="2" data-fill="布1_模様"/>
+      <rect x="42" y="-38" width="9" height="9" rx="2" data-fill="布1_模様"/>
+      <rect x="42" y="-25" width="9" height="9" rx="2" data-fill="布1_模様"/>
+      <rect x="42" y="-12" width="9" height="9" rx="2" data-fill="布1_模様"/>
+      <rect x="42" y="1" width="9" height="9" rx="2" data-fill="布1_模様"/>
+      <rect x="42" y="14" width="9" height="9" rx="2" data-fill="布1_模様"/>
+      <rect x="42" y="27" width="9" height="9" rx="2" data-fill="布1_模様"/>
+      <rect x="55" y="-38" width="9" height="9" rx="2" data-fill="布1_模様"/>
+      <rect x="55" y="-25" width="9" height="9" rx="2" data-fill="布1_模様"/>
+      <rect x="55" y="-12" width="9" height="9" rx="2" data-fill="布1_模様"/>
+      <rect x="55" y="1" width="9" height="9" rx="2" data-fill="布1_模様"/>
+      <rect x="55" y="14" width="9" height="9" rx="2" data-fill="布1_模様"/>
+      <rect x="55" y="27" width="9" height="9" rx="2" data-fill="布1_模様"/>
+    </g>
+    <rect id="布_青_タグ" x="34" y="-42" width="30" height="13" rx="3" data-fill="光"/>
+  </g>
+  <g id="水滴">
+    <g transform="translate(46 44) scale(1.3)"><path d="M0,-16 C5,-8 10,-2 10,5 A10,10 0 1 1 -10,5 C-10,-2 -5,-8 0,-16 Z" data-fill="水"/><ellipse cx="-3.5" cy="4" rx="2.6" ry="4" data-fill="光"/></g>
+    <g transform="translate(24 96) scale(0.85)"><path d="M0,-16 C5,-8 10,-2 10,5 A10,10 0 1 1 -10,5 C-10,-2 -5,-8 0,-16 Z" data-fill="水"/><ellipse cx="-3.5" cy="4" rx="2.6" ry="4" data-fill="光"/></g>
+    <g transform="translate(262 40) scale(1.05)"><path d="M0,-16 C5,-8 10,-2 10,5 A10,10 0 1 1 -10,5 C-10,-2 -5,-8 0,-16 Z" data-fill="水"/><ellipse cx="-3.5" cy="4" rx="2.6" ry="4" data-fill="光"/></g>
+  </g>
+  <g id="キラキラ">
+    <path transform="translate(228 22) scale(1.5)" d="M0,-12 Q1.8,-1.8 12,0 Q1.8,1.8 0,12 Q-1.8,1.8 -12,0 Q-1.8,-1.8 0,-12 Z" data-fill="光"/>
+    <path transform="translate(282 92) scale(0.9)" d="M0,-12 Q1.8,-1.8 12,0 Q1.8,1.8 0,12 Q-1.8,1.8 -12,0 Q-1.8,-1.8 0,-12 Z" data-fill="光"/>
+    <path transform="translate(150 18) scale(1)" d="M0,-12 Q1.8,-1.8 12,0 Q1.8,1.8 0,12 Q-1.8,1.8 -12,0 Q-1.8,-1.8 0,-12 Z" data-fill="光"/>
+    <path transform="translate(18 150) scale(0.8)" d="M0,-12 Q1.8,-1.8 12,0 Q1.8,1.8 0,12 Q-1.8,1.8 -12,0 Q-1.8,-1.8 0,-12 Z" data-fill="光"/>
+  </g>
+</svg>

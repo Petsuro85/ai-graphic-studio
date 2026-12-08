@@ -1,0 +1,98 @@
+{
+  "note": "手描き風の線（Rough.js）のひな形。長さ（strokeWidth・maxRandomnessOffset・fill.gap・fill.weight）は mm。画面用（px）の作品では、横幅を A4 縦の幅（210mm）に見立てて換算する。roughness：線の崩れ（0 でまっすぐ）・bowing：線のたわみ・maxRandomnessOffset：線のずれの上限・disableMultiStroke：true で線を1本だけ引く（初期は2本重ねて鉛筆らしくする）。fill.style：hachure（斜線）・cross-hatch（交差した斜線）・zigzag（ジグザグ）・dots（点描）・solid（べた塗り）",
+  "presets": [
+    {
+      "id": "pencil-soft",
+      "label": "やわらかい鉛筆",
+      "for": [
+        "gentle",
+        "natural",
+        "hand-texture"
+      ],
+      "roughness": 0.8,
+      "bowing": 0.6,
+      "strokeWidth": 0.35,
+      "maxRandomnessOffset": 0.45,
+      "fill": {
+        "style": "hachure",
+        "gap": 1.5,
+        "angle": -41,
+        "weight": 0.25
+      }
+    },
+    {
+      "id": "marker",
+      "label": "太いマーカー",
+      "for": [
+        "kids",
+        "lively",
+        "sale"
+      ],
+      "roughness": 1.2,
+      "bowing": 1.1,
+      "strokeWidth": 1.1,
+      "maxRandomnessOffset": 0.8,
+      "disableMultiStroke": true,
+      "fill": {
+        "style": "zigzag",
+        "gap": 2.4,
+        "angle": -30,
+        "weight": 0.9
+      }
+    },
+    {
+      "id": "chalk",
+      "label": "黒板のチョーク",
+      "for": [
+        "chalkboard"
+      ],
+      "roughness": 1.6,
+      "bowing": 0.8,
+      "strokeWidth": 0.55,
+      "maxRandomnessOffset": 0.6,
+      "fill": {
+        "style": "hachure",
+        "gap": 0.9,
+        "angle": -55,
+        "weight": 0.35
+      }
+    },
+    {
+      "id": "crosshatch",
+      "label": "細い線の網掛け（クロスハッチ）",
+      "for": [
+        "hand-texture",
+        "woodblock"
+      ],
+      "roughness": 0.5,
+      "bowing": 0.4,
+      "strokeWidth": 0.25,
+      "maxRandomnessOffset": 0.3,
+      "fill": {
+        "style": "cross-hatch",
+        "gap": 1.1,
+        "angle": -45,
+        "weight": 0.18
+      }
+    },
+    {
+      "id": "stipple",
+      "label": "点描",
+      "for": [
+        "hand-texture",
+        "natural"
+      ],
+      "roughness": 0.6,
+      "bowing": 0.5,
+      "strokeWidth": 0.3,
+      "maxRandomnessOffset": 0.35,
+      "disableMultiStroke": true,
+      "fill": {
+        "style": "dots",
+        "gap": 1.6,
+        "angle": -41,
+        "weight": 0.5
+      }
+    }
+  ]
+}

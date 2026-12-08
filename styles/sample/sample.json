@@ -1,0 +1,59 @@
+{
+  "title": "見本帳用の架空の商品（キラリクロス）",
+  "format": {
+    "kind": "pop",
+    "size": "A4",
+    "orientation": "portrait",
+    "safeMarginMm": 5,
+    "minTextPt": 7
+  },
+  "product": {
+    "name": "キラリクロス",
+    "subName": "マイクロファイバークロス 2枚組",
+    "catch": "水だけで、ピカッ！",
+    "banner": "店頭販売中！ ぜひ見ていってください",
+    "badge": "洗剤\nいらず",
+    "features": [
+      "洗剤なしで、油汚れがスルッと落ちる",
+      "キッチン・窓・車にも使える",
+      "洗ってくり返し使える"
+    ],
+    "price": {
+      "amount": 1980,
+      "taxIncluded": true,
+      "unit": "2枚組"
+    },
+    "notes": [
+      "※汚れの種類によっては落ちにくい場合があります。",
+      "※300回は当社の試験による目安です。",
+      "※イラストはイメージです。"
+    ],
+    "highlight": {
+      "pre": "洗って",
+      "value": "300",
+      "unit": "回",
+      "post": "くり返し使える"
+    },
+    "compare": {
+      "before": "使う前",
+      "after": "水でふいた後"
+    },
+    "question": "こんなお悩み、ありませんか？",
+    "worries": [
+      "コンロまわりのベタベタ汚れが落ちない",
+      "洗剤のふき残しが気になる",
+      "ふきんがすぐにダメになる"
+    ],
+    "answer": "そこで、"
+  },
+  "store": {
+    "message": "サンプルのお店\nサンプルストア",
+    "seller": "販売元"
+  },
+  "images": {
+    "product": "assets/kirari_cloth.svg",
+    "storeLogo": "assets/sample_store_logo.svg",
+    "companyLogo": "assets/sample_company_logo.svg",
+    "compare": "assets/plate.svg"
+  }
+}

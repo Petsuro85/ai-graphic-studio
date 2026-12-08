@@ -1,0 +1,3047 @@
+{
+  "note": "型（レイアウト）。format の形式ごとに配置を書く（A4 は mm と pt、SNS は px）。色は役割名（main・text など）で書き、実際の色・書体・飾りはスタイルから入る。emph＝スタイルの縁取り・影を付ける見出し、panel＝スタイルの角丸・枠線を付ける台紙、pill＝両端が丸い帯（角丸なしのスタイルでは四角）。下の帯（フッター）は formats に、背景は tools/compose.mjs が足す。台紙（paper）の上の文字は panelText、下の帯の文字は footerMain・footerText",
+  "layouts": [
+    {
+      "id": "standard",
+      "name": "定番（見出し＋絵＋価格）",
+      "summary": "見出し・商品の絵・特徴・価格をバランスよく並べる",
+      "focus": "全体",
+      "layers": [
+        {
+          "id": "コピー",
+          "elements": [
+            {
+              "id": "見出し帯",
+              "type": "ribbon",
+              "bind": "product.banner",
+              "box": {
+                "x": 22,
+                "y": 10,
+                "w": 166,
+                "h": 18
+              },
+              "fill": "main",
+              "font": "strong",
+              "size": 20,
+              "color": "onMain"
+            },
+            {
+              "id": "キャッチ",
+              "type": "text",
+              "bind": "product.catch",
+              "box": {
+                "x": 12,
+                "y": 34,
+                "w": 186,
+                "h": 24
+              },
+              "font": "catch",
+              "size": 56,
+              "minSize": 30,
+              "color": "catch",
+              "emph": true
+            },
+            {
+              "id": "商品名",
+              "type": "text",
+              "bind": "product.name",
+              "box": {
+                "x": 16,
+                "y": 60,
+                "w": 178,
+                "h": 28
+              },
+              "font": "headline",
+              "size": 84,
+              "minSize": 40,
+              "color": "name",
+              "emph": true
+            },
+            {
+              "id": "商品説明",
+              "type": "text",
+              "bind": "product.subName",
+              "box": {
+                "x": 46,
+                "y": 91.6,
+                "w": 118,
+                "h": 6.4
+              },
+              "font": "body",
+              "size": 15,
+              "color": "onAccent",
+              "on": "accent"
+            }
+          ]
+        },
+        {
+          "id": "価格",
+          "elements": [
+            {
+              "id": "価格表示",
+              "type": "price",
+              "bind": "product.price",
+              "box": {
+                "x": 125,
+                "y": 190,
+                "w": 68,
+                "h": 48
+              },
+              "font": "headline",
+              "subFont": "strong",
+              "size": 72,
+              "subSize": 0.3,
+              "color": "onMain",
+              "on": "main"
+            }
+          ]
+        },
+        {
+          "id": "特徴",
+          "elements": [
+            {
+              "id": "特徴リスト",
+              "type": "list",
+              "bind": "product.features",
+              "box": {
+                "x": 18,
+                "y": 191,
+                "w": 96,
+                "h": 46
+              },
+              "font": "strong",
+              "size": 15,
+              "color": "panelText",
+              "bullet": "main",
+              "on": "paper"
+            }
+          ]
+        },
+        {
+          "id": "注意書き",
+          "elements": [
+            {
+              "id": "注意書き文",
+              "type": "text",
+              "bind": "product.notes",
+              "box": {
+                "x": 14,
+                "y": 244,
+                "w": 182,
+                "h": 10
+              },
+              "font": "body",
+              "size": 8,
+              "color": "text",
+              "align": "left",
+              "wrap": true
+            }
+          ]
+        },
+        {
+          "id": "装飾",
+          "elements": [
+            {
+              "id": "特長バッジ",
+              "type": "badge",
+              "bind": "product.badge",
+              "box": {
+                "x": 150,
+                "y": 100,
+                "w": 48,
+                "h": 48
+              },
+              "fill": "main",
+              "font": "headline",
+              "size": 30,
+              "color": "onMain",
+              "allowOverlap": true
+            },
+            {
+              "id": "説明の帯",
+              "type": "rect",
+              "box": {
+                "x": 44,
+                "y": 90.5,
+                "w": 122,
+                "h": 8.6
+              },
+              "fill": "accent",
+              "pill": true
+            },
+            {
+              "id": "特徴の台紙",
+              "type": "rect",
+              "box": {
+                "x": 13,
+                "y": 186,
+                "w": 105,
+                "h": 56
+              },
+              "fill": "paper",
+              "panel": true
+            },
+            {
+              "id": "価格の台紙",
+              "type": "rect",
+              "box": {
+                "x": 121,
+                "y": 186,
+                "w": 76,
+                "h": 56
+              },
+              "fill": "main",
+              "panel": true
+            }
+          ]
+        },
+        {
+          "id": "イラスト",
+          "elements": [
+            {
+              "id": "商品イラスト",
+              "type": "illustration",
+              "src": "product",
+              "box": {
+                "x": 20,
+                "y": 102,
+                "w": 150,
+                "h": 80
+              }
+            }
+          ]
+        }
+      ],
+      "format": "A4-portrait"
+    },
+    {
+      "id": "big-visual",
+      "name": "絵を大きく",
+      "summary": "商品の絵を主役にして、価格を絵に重ねる",
+      "focus": "商品",
+      "layers": [
+        {
+          "id": "コピー",
+          "elements": [
+            {
+              "id": "商品名",
+              "type": "text",
+              "bind": "product.name",
+              "box": {
+                "x": 14,
+                "y": 12,
+                "w": 182,
+                "h": 28
+              },
+              "font": "headline",
+              "size": 80,
+              "minSize": 40,
+              "color": "name",
+              "emph": true
+            },
+            {
+              "id": "商品説明",
+              "type": "text",
+              "bind": "product.subName",
+              "box": {
+                "x": 46,
+                "y": 43.6,
+                "w": 118,
+                "h": 6.4
+              },
+              "font": "body",
+              "size": 15,
+              "color": "onAccent",
+              "on": "accent"
+            },
+            {
+              "id": "キャッチ",
+              "type": "text",
+              "bind": "product.catch",
+              "box": {
+                "x": 12,
+                "y": 188,
+                "w": 186,
+                "h": 22
+              },
+              "font": "catch",
+              "size": 52,
+              "minSize": 28,
+              "color": "catch",
+              "emph": true
+            }
+          ]
+        },
+        {
+          "id": "価格",
+          "elements": [
+            {
+              "id": "価格表示",
+              "type": "price",
+              "bind": "product.price",
+              "box": {
+                "x": 20,
+                "y": 141,
+                "w": 46,
+                "h": 36
+              },
+              "font": "headline",
+              "subFont": "strong",
+              "size": 54,
+              "subSize": 0.3,
+              "color": "onMain",
+              "on": "main",
+              "allowOverlap": true
+            }
+          ]
+        },
+        {
+          "id": "特徴",
+          "elements": [
+            {
+              "id": "特徴_1",
+              "type": "text",
+              "bind": "product.features.0",
+              "box": {
+                "x": 16,
+                "y": 217,
+                "w": 54,
+                "h": 20
+              },
+              "font": "strong",
+              "size": 13,
+              "minSize": 9,
+              "color": "panelText",
+              "on": "paper",
+              "wrap": true
+            },
+            {
+              "id": "特徴_2",
+              "type": "text",
+              "bind": "product.features.1",
+              "box": {
+                "x": 78,
+                "y": 217,
+                "w": 54,
+                "h": 20
+              },
+              "font": "strong",
+              "size": 13,
+              "minSize": 9,
+              "color": "panelText",
+              "on": "paper",
+              "wrap": true
+            },
+            {
+              "id": "特徴_3",
+              "type": "text",
+              "bind": "product.features.2",
+              "box": {
+                "x": 140,
+                "y": 217,
+                "w": 54,
+                "h": 20
+              },
+              "font": "strong",
+              "size": 13,
+              "minSize": 9,
+              "color": "panelText",
+              "on": "paper",
+              "wrap": true
+            }
+          ]
+        },
+        {
+          "id": "注意書き",
+          "elements": [
+            {
+              "id": "注意書き文",
+              "type": "text",
+              "bind": "product.notes",
+              "box": {
+                "x": 14,
+                "y": 244,
+                "w": 182,
+                "h": 10
+              },
+              "font": "body",
+              "size": 8,
+              "color": "text",
+              "align": "left",
+              "wrap": true
+            }
+          ]
+        },
+        {
+          "id": "装飾",
+          "elements": [
+            {
+              "id": "特長バッジ",
+              "type": "badge",
+              "bind": "product.badge",
+              "box": {
+                "x": 150,
+                "y": 54,
+                "w": 46,
+                "h": 46
+              },
+              "fill": "main",
+              "font": "headline",
+              "size": 28,
+              "color": "onMain",
+              "allowOverlap": true
+            },
+            {
+              "id": "価格の台紙",
+              "type": "rect",
+              "box": {
+                "x": 12,
+                "y": 133,
+                "w": 62,
+                "h": 52
+              },
+              "fill": "main",
+              "radius": 26,
+              "stroke": "paper",
+              "strokeWidth": 1.4
+            },
+            {
+              "id": "説明の帯",
+              "type": "rect",
+              "box": {
+                "x": 44,
+                "y": 42.5,
+                "w": 122,
+                "h": 8.6
+              },
+              "fill": "accent",
+              "pill": true
+            },
+            {
+              "id": "特徴の台紙_1",
+              "type": "rect",
+              "box": {
+                "x": 13,
+                "y": 214,
+                "w": 60,
+                "h": 26
+              },
+              "fill": "paper",
+              "panel": true
+            },
+            {
+              "id": "特徴の台紙_2",
+              "type": "rect",
+              "box": {
+                "x": 75,
+                "y": 214,
+                "w": 60,
+                "h": 26
+              },
+              "fill": "paper",
+              "panel": true
+            },
+            {
+              "id": "特徴の台紙_3",
+              "type": "rect",
+              "box": {
+                "x": 137,
+                "y": 214,
+                "w": 60,
+                "h": 26
+              },
+              "fill": "paper",
+              "panel": true
+            }
+          ]
+        },
+        {
+          "id": "イラスト",
+          "elements": [
+            {
+              "id": "商品イラスト",
+              "type": "illustration",
+              "src": "product",
+              "box": {
+                "x": 8,
+                "y": 54,
+                "w": 194,
+                "h": 130
+              }
+            }
+          ]
+        }
+      ],
+      "format": "A4-portrait"
+    },
+    {
+      "id": "features-3",
+      "name": "特徴3点",
+      "summary": "番号つきの3つの特徴で、良さを順に伝える",
+      "focus": "特徴",
+      "layers": [
+        {
+          "id": "コピー",
+          "elements": [
+            {
+              "id": "見出し帯",
+              "type": "ribbon",
+              "bind": "product.banner",
+              "box": {
+                "x": 22,
+                "y": 10,
+                "w": 166,
+                "h": 16
+              },
+              "fill": "main",
+              "font": "strong",
+              "size": 18,
+              "color": "onMain"
+            },
+            {
+              "id": "キャッチ",
+              "type": "text",
+              "bind": "product.catch",
+              "box": {
+                "x": 12,
+                "y": 30,
+                "w": 186,
+                "h": 18
+              },
+              "font": "catch",
+              "size": 44,
+              "minSize": 26,
+              "color": "catch",
+              "emph": true
+            },
+            {
+              "id": "商品名",
+              "type": "text",
+              "bind": "product.name",
+              "box": {
+                "x": 16,
+                "y": 50,
+                "w": 178,
+                "h": 26
+              },
+              "font": "headline",
+              "size": 80,
+              "minSize": 40,
+              "color": "name",
+              "emph": true
+            },
+            {
+              "id": "商品説明",
+              "type": "text",
+              "bind": "product.subName",
+              "box": {
+                "x": 46,
+                "y": 79.6,
+                "w": 118,
+                "h": 6.4
+              },
+              "font": "body",
+              "size": 15,
+              "color": "onAccent",
+              "on": "accent"
+            }
+          ]
+        },
+        {
+          "id": "特徴",
+          "elements": [
+            {
+              "id": "特徴_1",
+              "type": "text",
+              "bind": "product.features.0",
+              "box": {
+                "x": 38,
+                "y": 150.5,
+                "w": 154,
+                "h": 17
+              },
+              "font": "strong",
+              "size": 18,
+              "minSize": 11,
+              "color": "panelText",
+              "align": "left",
+              "on": "paper"
+            },
+            {
+              "id": "特徴_2",
+              "type": "text",
+              "bind": "product.features.1",
+              "box": {
+                "x": 38,
+                "y": 174.5,
+                "w": 154,
+                "h": 17
+              },
+              "font": "strong",
+              "size": 18,
+              "minSize": 11,
+              "color": "panelText",
+              "align": "left",
+              "on": "paper"
+            },
+            {
+              "id": "特徴_3",
+              "type": "text",
+              "bind": "product.features.2",
+              "box": {
+                "x": 38,
+                "y": 198.5,
+                "w": 154,
+                "h": 17
+              },
+              "font": "strong",
+              "size": 18,
+              "minSize": 11,
+              "color": "panelText",
+              "align": "left",
+              "on": "paper"
+            },
+            {
+              "id": "番号_1",
+              "type": "badge",
+              "text": "1",
+              "box": {
+                "x": 17,
+                "y": 150,
+                "w": 18,
+                "h": 18
+              },
+              "shape": "circle",
+              "ring": null,
+              "fill": "main",
+              "font": "headline",
+              "size": 24,
+              "color": "onMain"
+            },
+            {
+              "id": "番号_2",
+              "type": "badge",
+              "text": "2",
+              "box": {
+                "x": 17,
+                "y": 174,
+                "w": 18,
+                "h": 18
+              },
+              "shape": "circle",
+              "ring": null,
+              "fill": "main",
+              "font": "headline",
+              "size": 24,
+              "color": "onMain"
+            },
+            {
+              "id": "番号_3",
+              "type": "badge",
+              "text": "3",
+              "box": {
+                "x": 17,
+                "y": 198,
+                "w": 18,
+                "h": 18
+              },
+              "shape": "circle",
+              "ring": null,
+              "fill": "main",
+              "font": "headline",
+              "size": 24,
+              "color": "onMain"
+            }
+          ]
+        },
+        {
+          "id": "価格",
+          "elements": [
+            {
+              "id": "価格表示",
+              "type": "price",
+              "bind": "product.price",
+              "box": {
+                "x": 20,
+                "y": 225,
+                "w": 170,
+                "h": 17
+              },
+              "font": "headline",
+              "subFont": "strong",
+              "size": 52,
+              "subSize": 0.32,
+              "color": "onMain",
+              "on": "main",
+              "inline": true
+            }
+          ]
+        },
+        {
+          "id": "注意書き",
+          "elements": [
+            {
+              "id": "注意書き文",
+              "type": "text",
+              "bind": "product.notes",
+              "box": {
+                "x": 14,
+                "y": 245.5,
+                "w": 182,
+                "h": 9
+              },
+              "font": "body",
+              "size": 8,
+              "color": "text",
+              "align": "left",
+              "wrap": true
+            }
+          ]
+        },
+        {
+          "id": "装飾",
+          "elements": [
+            {
+              "id": "特長バッジ",
+              "type": "badge",
+              "bind": "product.badge",
+              "box": {
+                "x": 148,
+                "y": 92,
+                "w": 50,
+                "h": 50
+              },
+              "fill": "main",
+              "font": "headline",
+              "size": 30,
+              "color": "onMain",
+              "allowOverlap": true
+            },
+            {
+              "id": "説明の帯",
+              "type": "rect",
+              "box": {
+                "x": 44,
+                "y": 78.5,
+                "w": 122,
+                "h": 8.6
+              },
+              "fill": "accent",
+              "pill": true
+            },
+            {
+              "id": "特徴の台紙_1",
+              "type": "rect",
+              "box": {
+                "x": 13,
+                "y": 148,
+                "w": 184,
+                "h": 22
+              },
+              "fill": "paper",
+              "panel": true
+            },
+            {
+              "id": "特徴の台紙_2",
+              "type": "rect",
+              "box": {
+                "x": 13,
+                "y": 172,
+                "w": 184,
+                "h": 22
+              },
+              "fill": "paper",
+              "panel": true
+            },
+            {
+              "id": "特徴の台紙_3",
+              "type": "rect",
+              "box": {
+                "x": 13,
+                "y": 196,
+                "w": 184,
+                "h": 22
+              },
+              "fill": "paper",
+              "panel": true
+            },
+            {
+              "id": "価格の帯",
+              "type": "rect",
+              "box": {
+                "x": 13,
+                "y": 223,
+                "w": 184,
+                "h": 21
+              },
+              "fill": "main",
+              "panel": true
+            }
+          ]
+        },
+        {
+          "id": "イラスト",
+          "elements": [
+            {
+              "id": "商品イラスト",
+              "type": "illustration",
+              "src": "product",
+              "box": {
+                "x": 16,
+                "y": 89,
+                "w": 124,
+                "h": 56
+              }
+            }
+          ]
+        }
+      ],
+      "format": "A4-portrait"
+    },
+    {
+      "id": "big-number",
+      "name": "大きな数字で見せる",
+      "summary": "いちばん伝えたい数字を、画面いっぱいに大きく見せる",
+      "focus": "数字",
+      "layers": [
+        {
+          "id": "コピー",
+          "elements": [
+            {
+              "id": "見出し帯",
+              "type": "ribbon",
+              "bind": "product.banner",
+              "box": {
+                "x": 22,
+                "y": 10,
+                "w": 166,
+                "h": 16
+              },
+              "fill": "main",
+              "font": "strong",
+              "size": 18,
+              "color": "onMain"
+            },
+            {
+              "id": "商品名",
+              "type": "text",
+              "bind": "product.name",
+              "box": {
+                "x": 16,
+                "y": 30,
+                "w": 178,
+                "h": 22
+              },
+              "font": "headline",
+              "size": 64,
+              "minSize": 36,
+              "color": "name",
+              "emph": true
+            },
+            {
+              "id": "商品説明",
+              "type": "text",
+              "bind": "product.subName",
+              "box": {
+                "x": 46,
+                "y": 56.1,
+                "w": 118,
+                "h": 6.4
+              },
+              "font": "body",
+              "size": 15,
+              "color": "onAccent",
+              "on": "accent"
+            }
+          ]
+        },
+        {
+          "id": "数字",
+          "elements": [
+            {
+              "id": "大きな数字",
+              "type": "number",
+              "bind": "product.highlight",
+              "box": {
+                "x": 12,
+                "y": 68,
+                "w": 186,
+                "h": 74
+              },
+              "font": "headline",
+              "subFont": "catch",
+              "size": 230,
+              "subSize": 0.2,
+              "color": "name",
+              "subColor": "catch",
+              "emph": true
+            }
+          ]
+        },
+        {
+          "id": "価格",
+          "elements": [
+            {
+              "id": "価格表示",
+              "type": "price",
+              "bind": "product.price",
+              "box": {
+                "x": 18,
+                "y": 217,
+                "w": 174,
+                "h": 20
+              },
+              "font": "headline",
+              "subFont": "strong",
+              "size": 52,
+              "subSize": 0.32,
+              "color": "onMain",
+              "on": "main",
+              "inline": true
+            }
+          ]
+        },
+        {
+          "id": "注意書き",
+          "elements": [
+            {
+              "id": "注意書き文",
+              "type": "text",
+              "bind": "product.notes",
+              "box": {
+                "x": 14,
+                "y": 244,
+                "w": 182,
+                "h": 10
+              },
+              "font": "body",
+              "size": 8,
+              "color": "text",
+              "align": "left",
+              "wrap": true
+            }
+          ]
+        },
+        {
+          "id": "装飾",
+          "elements": [
+            {
+              "id": "特長バッジ",
+              "type": "badge",
+              "bind": "product.badge",
+              "box": {
+                "x": 146,
+                "y": 148,
+                "w": 50,
+                "h": 50
+              },
+              "fill": "main",
+              "font": "headline",
+              "size": 30,
+              "color": "onMain",
+              "allowOverlap": true
+            },
+            {
+              "id": "説明の帯",
+              "type": "rect",
+              "box": {
+                "x": 44,
+                "y": 55,
+                "w": 122,
+                "h": 8.6
+              },
+              "fill": "accent",
+              "pill": true
+            },
+            {
+              "id": "価格の帯",
+              "type": "rect",
+              "box": {
+                "x": 13,
+                "y": 214,
+                "w": 184,
+                "h": 26
+              },
+              "fill": "main",
+              "panel": true
+            }
+          ]
+        },
+        {
+          "id": "イラスト",
+          "elements": [
+            {
+              "id": "商品イラスト",
+              "type": "illustration",
+              "src": "product",
+              "box": {
+                "x": 16,
+                "y": 146,
+                "w": 124,
+                "h": 62
+              }
+            }
+          ]
+        }
+      ],
+      "format": "A4-portrait"
+    },
+    {
+      "id": "before-after",
+      "name": "ビフォーアフター",
+      "summary": "使う前と使った後を並べて、違いをひと目で見せる",
+      "focus": "効果",
+      "layers": [
+        {
+          "id": "コピー",
+          "elements": [
+            {
+              "id": "見出し帯",
+              "type": "ribbon",
+              "bind": "product.banner",
+              "box": {
+                "x": 22,
+                "y": 10,
+                "w": 166,
+                "h": 16
+              },
+              "fill": "main",
+              "font": "strong",
+              "size": 18,
+              "color": "onMain"
+            },
+            {
+              "id": "キャッチ",
+              "type": "text",
+              "bind": "product.catch",
+              "box": {
+                "x": 12,
+                "y": 30,
+                "w": 186,
+                "h": 18
+              },
+              "font": "catch",
+              "size": 44,
+              "minSize": 26,
+              "color": "catch",
+              "emph": true
+            },
+            {
+              "id": "商品名",
+              "type": "text",
+              "bind": "product.name",
+              "box": {
+                "x": 16,
+                "y": 50,
+                "w": 178,
+                "h": 24
+              },
+              "font": "headline",
+              "size": 76,
+              "minSize": 40,
+              "color": "name",
+              "emph": true
+            },
+            {
+              "id": "商品説明",
+              "type": "text",
+              "bind": "product.subName",
+              "box": {
+                "x": 46,
+                "y": 78.1,
+                "w": 118,
+                "h": 6.4
+              },
+              "font": "body",
+              "size": 15,
+              "color": "onAccent",
+              "on": "accent"
+            }
+          ]
+        },
+        {
+          "id": "比較",
+          "elements": [
+            {
+              "id": "使う前の札",
+              "type": "ribbon",
+              "bind": "product.compare.before",
+              "box": {
+                "x": 25,
+                "y": 91,
+                "w": 62,
+                "h": 11
+              },
+              "notch": 3,
+              "fill": "accent",
+              "font": "strong",
+              "size": 16,
+              "color": "onAccent"
+            },
+            {
+              "id": "使った後の札",
+              "type": "ribbon",
+              "bind": "product.compare.after",
+              "box": {
+                "x": 123,
+                "y": 91,
+                "w": 62,
+                "h": 11
+              },
+              "notch": 3,
+              "fill": "main",
+              "font": "strong",
+              "size": 16,
+              "color": "onMain"
+            },
+            {
+              "id": "矢印",
+              "type": "arrow",
+              "box": {
+                "x": 100,
+                "y": 128,
+                "w": 10,
+                "h": 18
+              },
+              "fill": "main",
+              "direction": "right"
+            },
+            {
+              "id": "使う前の絵",
+              "type": "illustration",
+              "src": "compare",
+              "box": {
+                "x": 17,
+                "y": 106,
+                "w": 78,
+                "h": 70
+              },
+              "on": "paper",
+              "show": "before"
+            },
+            {
+              "id": "使った後の絵",
+              "type": "illustration",
+              "src": "compare",
+              "box": {
+                "x": 115,
+                "y": 106,
+                "w": 78,
+                "h": 70
+              },
+              "on": "paper",
+              "show": "after"
+            },
+            {
+              "id": "使う前の台紙",
+              "type": "rect",
+              "box": {
+                "x": 13,
+                "y": 96,
+                "w": 86,
+                "h": 84
+              },
+              "fill": "paper",
+              "panel": true
+            },
+            {
+              "id": "使った後の台紙",
+              "type": "rect",
+              "box": {
+                "x": 111,
+                "y": 96,
+                "w": 86,
+                "h": 84
+              },
+              "fill": "paper",
+              "panel": true
+            }
+          ]
+        },
+        {
+          "id": "価格",
+          "elements": [
+            {
+              "id": "価格表示",
+              "type": "price",
+              "bind": "product.price",
+              "box": {
+                "x": 125,
+                "y": 190,
+                "w": 68,
+                "h": 48
+              },
+              "font": "headline",
+              "subFont": "strong",
+              "size": 72,
+              "subSize": 0.3,
+              "color": "onMain",
+              "on": "main"
+            }
+          ]
+        },
+        {
+          "id": "特徴",
+          "elements": [
+            {
+              "id": "特徴リスト",
+              "type": "list",
+              "bind": "product.features",
+              "box": {
+                "x": 18,
+                "y": 191,
+                "w": 96,
+                "h": 46
+              },
+              "font": "strong",
+              "size": 15,
+              "color": "panelText",
+              "bullet": "main",
+              "on": "paper"
+            }
+          ]
+        },
+        {
+          "id": "注意書き",
+          "elements": [
+            {
+              "id": "注意書き文",
+              "type": "text",
+              "bind": "product.notes",
+              "box": {
+                "x": 14,
+                "y": 244,
+                "w": 182,
+                "h": 10
+              },
+              "font": "body",
+              "size": 8,
+              "color": "text",
+              "align": "left",
+              "wrap": true
+            }
+          ]
+        },
+        {
+          "id": "装飾",
+          "elements": [
+            {
+              "id": "説明の帯",
+              "type": "rect",
+              "box": {
+                "x": 44,
+                "y": 77,
+                "w": 122,
+                "h": 8.6
+              },
+              "fill": "accent",
+              "pill": true
+            },
+            {
+              "id": "特徴の台紙",
+              "type": "rect",
+              "box": {
+                "x": 13,
+                "y": 186,
+                "w": 105,
+                "h": 56
+              },
+              "fill": "paper",
+              "panel": true
+            },
+            {
+              "id": "価格の台紙",
+              "type": "rect",
+              "box": {
+                "x": 121,
+                "y": 186,
+                "w": 76,
+                "h": 56
+              },
+              "fill": "main",
+              "panel": true
+            }
+          ]
+        }
+      ],
+      "format": "A4-portrait"
+    },
+    {
+      "id": "problem-solution",
+      "name": "お悩み→解決",
+      "summary": "お客様の困りごとを先に挙げて、商品で解決する流れで見せる",
+      "focus": "共感",
+      "layers": [
+        {
+          "id": "お悩み",
+          "elements": [
+            {
+              "id": "問いかけ帯",
+              "type": "ribbon",
+              "bind": "product.question",
+              "box": {
+                "x": 22,
+                "y": 10,
+                "w": 166,
+                "h": 18
+              },
+              "fill": "accent",
+              "font": "strong",
+              "size": 22,
+              "color": "onAccent"
+            },
+            {
+              "id": "お悩みリスト",
+              "type": "list",
+              "bind": "product.worries",
+              "box": {
+                "x": 22,
+                "y": 37,
+                "w": 166,
+                "h": 50
+              },
+              "font": "strong",
+              "size": 17,
+              "color": "panelText",
+              "bullet": "accent",
+              "on": "paper"
+            },
+            {
+              "id": "お悩みの台紙",
+              "type": "rect",
+              "box": {
+                "x": 13,
+                "y": 33,
+                "w": 184,
+                "h": 58
+              },
+              "fill": "paper",
+              "panel": true
+            },
+            {
+              "id": "矢印",
+              "type": "arrow",
+              "box": {
+                "x": 92,
+                "y": 93,
+                "w": 26,
+                "h": 12
+              },
+              "fill": "main",
+              "direction": "down"
+            }
+          ]
+        },
+        {
+          "id": "コピー",
+          "elements": [
+            {
+              "id": "答え",
+              "type": "text",
+              "bind": "product.answer",
+              "box": {
+                "x": 40,
+                "y": 106.5,
+                "w": 130,
+                "h": 12
+              },
+              "font": "catch",
+              "size": 32,
+              "color": "catch",
+              "emph": true
+            },
+            {
+              "id": "商品名",
+              "type": "text",
+              "bind": "product.name",
+              "box": {
+                "x": 16,
+                "y": 123,
+                "w": 178,
+                "h": 26
+              },
+              "font": "headline",
+              "size": 84,
+              "minSize": 40,
+              "color": "name",
+              "emph": true
+            },
+            {
+              "id": "商品説明",
+              "type": "text",
+              "bind": "product.subName",
+              "box": {
+                "x": 46,
+                "y": 152.1,
+                "w": 118,
+                "h": 6.4
+              },
+              "font": "body",
+              "size": 15,
+              "color": "onAccent",
+              "on": "accent"
+            }
+          ]
+        },
+        {
+          "id": "価格",
+          "elements": [
+            {
+              "id": "価格表示",
+              "type": "price",
+              "bind": "product.price",
+              "box": {
+                "x": 132,
+                "y": 174,
+                "w": 61,
+                "h": 52
+              },
+              "font": "headline",
+              "subFont": "strong",
+              "size": 64,
+              "subSize": 0.3,
+              "color": "onMain",
+              "on": "main"
+            }
+          ]
+        },
+        {
+          "id": "注意書き",
+          "elements": [
+            {
+              "id": "注意書き文",
+              "type": "text",
+              "bind": "product.notes",
+              "box": {
+                "x": 14,
+                "y": 244,
+                "w": 182,
+                "h": 10
+              },
+              "font": "body",
+              "size": 8,
+              "color": "text",
+              "align": "left",
+              "wrap": true
+            }
+          ]
+        },
+        {
+          "id": "装飾",
+          "elements": [
+            {
+              "id": "説明の帯",
+              "type": "rect",
+              "box": {
+                "x": 44,
+                "y": 151,
+                "w": 122,
+                "h": 8.6
+              },
+              "fill": "accent",
+              "pill": true
+            },
+            {
+              "id": "価格の台紙",
+              "type": "rect",
+              "box": {
+                "x": 128,
+                "y": 168,
+                "w": 69,
+                "h": 64
+              },
+              "fill": "main",
+              "panel": true
+            }
+          ]
+        },
+        {
+          "id": "イラスト",
+          "elements": [
+            {
+              "id": "商品イラスト",
+              "type": "illustration",
+              "src": "product",
+              "box": {
+                "x": 14,
+                "y": 164,
+                "w": 112,
+                "h": 72
+              }
+            }
+          ]
+        }
+      ],
+      "format": "A4-portrait"
+    },
+    {
+      "id": "standard-wide",
+      "format": "A4-landscape",
+      "name": "定番（横）",
+      "summary": "左に見出しと特徴、右に絵と価格。フリップの基本形",
+      "focus": "全体",
+      "layers": [
+        {
+          "id": "コピー",
+          "elements": [
+            {
+              "id": "見出し帯",
+              "type": "ribbon",
+              "bind": "product.banner",
+              "box": {
+                "x": 14,
+                "y": 8,
+                "w": 150,
+                "h": 15
+              },
+              "fill": "main",
+              "font": "strong",
+              "size": 18,
+              "color": "onMain"
+            },
+            {
+              "id": "キャッチ",
+              "type": "text",
+              "bind": "product.catch",
+              "box": {
+                "x": 14,
+                "y": 26,
+                "w": 150,
+                "h": 18
+              },
+              "font": "catch",
+              "size": 46,
+              "minSize": 26,
+              "color": "catch",
+              "emph": true
+            },
+            {
+              "id": "商品名",
+              "type": "text",
+              "bind": "product.name",
+              "box": {
+                "x": 14,
+                "y": 45,
+                "w": 150,
+                "h": 28
+              },
+              "font": "headline",
+              "size": 84,
+              "minSize": 40,
+              "color": "name",
+              "emph": true
+            },
+            {
+              "id": "商品説明",
+              "type": "text",
+              "bind": "product.subName",
+              "box": {
+                "x": 26,
+                "y": 77.1,
+                "w": 126,
+                "h": 6.4
+              },
+              "font": "body",
+              "size": 15,
+              "color": "onAccent",
+              "on": "accent"
+            }
+          ]
+        },
+        {
+          "id": "価格",
+          "elements": [
+            {
+              "id": "価格表示",
+              "type": "price",
+              "bind": "product.price",
+              "box": {
+                "x": 178,
+                "y": 108,
+                "w": 104,
+                "h": 42
+              },
+              "font": "headline",
+              "subFont": "strong",
+              "size": 72,
+              "subSize": 0.3,
+              "color": "onMain",
+              "on": "main"
+            }
+          ]
+        },
+        {
+          "id": "特徴",
+          "elements": [
+            {
+              "id": "特徴リスト",
+              "type": "list",
+              "bind": "product.features",
+              "box": {
+                "x": 20,
+                "y": 96,
+                "w": 140,
+                "h": 54
+              },
+              "font": "strong",
+              "size": 17,
+              "color": "panelText",
+              "bullet": "main",
+              "on": "paper"
+            }
+          ]
+        },
+        {
+          "id": "注意書き",
+          "elements": [
+            {
+              "id": "注意書き文",
+              "type": "text",
+              "bind": "product.notes",
+              "box": {
+                "x": 14,
+                "y": 162,
+                "w": 274,
+                "h": 12
+              },
+              "font": "body",
+              "size": 8,
+              "color": "text",
+              "align": "left",
+              "wrap": true
+            }
+          ]
+        },
+        {
+          "id": "装飾",
+          "elements": [
+            {
+              "id": "特長バッジ",
+              "type": "badge",
+              "bind": "product.badge",
+              "box": {
+                "x": 246,
+                "y": 6,
+                "w": 44,
+                "h": 44
+              },
+              "fill": "main",
+              "font": "headline",
+              "size": 26,
+              "color": "onMain",
+              "allowOverlap": true
+            },
+            {
+              "id": "説明の帯",
+              "type": "rect",
+              "box": {
+                "x": 24,
+                "y": 76,
+                "w": 130,
+                "h": 8.6
+              },
+              "fill": "accent",
+              "pill": true
+            },
+            {
+              "id": "特徴の台紙",
+              "type": "rect",
+              "box": {
+                "x": 14,
+                "y": 92,
+                "w": 150,
+                "h": 62
+              },
+              "fill": "paper",
+              "panel": true
+            },
+            {
+              "id": "価格の台紙",
+              "type": "rect",
+              "box": {
+                "x": 172,
+                "y": 104,
+                "w": 116,
+                "h": 50
+              },
+              "fill": "main",
+              "panel": true
+            }
+          ]
+        },
+        {
+          "id": "イラスト",
+          "elements": [
+            {
+              "id": "商品イラスト",
+              "type": "illustration",
+              "src": "product",
+              "box": {
+                "x": 170,
+                "y": 14,
+                "w": 118,
+                "h": 82
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "big-number-wide",
+      "format": "A4-landscape",
+      "name": "大きな数字で見せる（横）",
+      "summary": "左に大きな数字、右に絵と価格。番組で数字を見せるフリップに",
+      "focus": "数字",
+      "layers": [
+        {
+          "id": "コピー",
+          "elements": [
+            {
+              "id": "見出し帯",
+              "type": "ribbon",
+              "bind": "product.banner",
+              "box": {
+                "x": 14,
+                "y": 8,
+                "w": 150,
+                "h": 15
+              },
+              "fill": "main",
+              "font": "strong",
+              "size": 18,
+              "color": "onMain"
+            },
+            {
+              "id": "商品名",
+              "type": "text",
+              "bind": "product.name",
+              "box": {
+                "x": 14,
+                "y": 26,
+                "w": 150,
+                "h": 24
+              },
+              "font": "headline",
+              "size": 72,
+              "minSize": 36,
+              "color": "name",
+              "emph": true
+            },
+            {
+              "id": "商品説明",
+              "type": "text",
+              "bind": "product.subName",
+              "box": {
+                "x": 26,
+                "y": 54.1,
+                "w": 126,
+                "h": 6.4
+              },
+              "font": "body",
+              "size": 15,
+              "color": "onAccent",
+              "on": "accent"
+            }
+          ]
+        },
+        {
+          "id": "数字",
+          "elements": [
+            {
+              "id": "大きな数字",
+              "type": "number",
+              "bind": "product.highlight",
+              "box": {
+                "x": 14,
+                "y": 66,
+                "w": 150,
+                "h": 86
+              },
+              "font": "headline",
+              "subFont": "catch",
+              "size": 230,
+              "subSize": 0.2,
+              "color": "name",
+              "subColor": "catch",
+              "emph": true
+            }
+          ]
+        },
+        {
+          "id": "価格",
+          "elements": [
+            {
+              "id": "価格表示",
+              "type": "price",
+              "bind": "product.price",
+              "box": {
+                "x": 178,
+                "y": 104,
+                "w": 104,
+                "h": 46
+              },
+              "font": "headline",
+              "subFont": "strong",
+              "size": 72,
+              "subSize": 0.3,
+              "color": "onMain",
+              "on": "main"
+            }
+          ]
+        },
+        {
+          "id": "注意書き",
+          "elements": [
+            {
+              "id": "注意書き文",
+              "type": "text",
+              "bind": "product.notes",
+              "box": {
+                "x": 14,
+                "y": 162,
+                "w": 274,
+                "h": 12
+              },
+              "font": "body",
+              "size": 8,
+              "color": "text",
+              "align": "left",
+              "wrap": true
+            }
+          ]
+        },
+        {
+          "id": "装飾",
+          "elements": [
+            {
+              "id": "特長バッジ",
+              "type": "badge",
+              "bind": "product.badge",
+              "box": {
+                "x": 246,
+                "y": 70,
+                "w": 42,
+                "h": 42
+              },
+              "fill": "main",
+              "font": "headline",
+              "size": 24,
+              "color": "onMain",
+              "allowOverlap": true
+            },
+            {
+              "id": "説明の帯",
+              "type": "rect",
+              "box": {
+                "x": 24,
+                "y": 53,
+                "w": 130,
+                "h": 8.6
+              },
+              "fill": "accent",
+              "pill": true
+            },
+            {
+              "id": "価格の台紙",
+              "type": "rect",
+              "box": {
+                "x": 172,
+                "y": 100,
+                "w": 116,
+                "h": 54
+              },
+              "fill": "main",
+              "panel": true
+            }
+          ]
+        },
+        {
+          "id": "イラスト",
+          "elements": [
+            {
+              "id": "商品イラスト",
+              "type": "illustration",
+              "src": "product",
+              "box": {
+                "x": 172,
+                "y": 10,
+                "w": 116,
+                "h": 82
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "before-after-wide",
+      "format": "A4-landscape",
+      "name": "ビフォーアフター（横）",
+      "summary": "右に使う前と使った後を上下に並べ、左に商品と価格",
+      "focus": "効果",
+      "layers": [
+        {
+          "id": "コピー",
+          "elements": [
+            {
+              "id": "見出し帯",
+              "type": "ribbon",
+              "bind": "product.banner",
+              "box": {
+                "x": 14,
+                "y": 8,
+                "w": 136,
+                "h": 14
+              },
+              "fill": "main",
+              "font": "strong",
+              "size": 16,
+              "color": "onMain"
+            },
+            {
+              "id": "キャッチ",
+              "type": "text",
+              "bind": "product.catch",
+              "box": {
+                "x": 14,
+                "y": 25,
+                "w": 136,
+                "h": 16
+              },
+              "font": "catch",
+              "size": 40,
+              "minSize": 24,
+              "color": "catch",
+              "emph": true
+            },
+            {
+              "id": "商品名",
+              "type": "text",
+              "bind": "product.name",
+              "box": {
+                "x": 14,
+                "y": 42,
+                "w": 136,
+                "h": 24
+              },
+              "font": "headline",
+              "size": 72,
+              "minSize": 36,
+              "color": "name",
+              "emph": true
+            },
+            {
+              "id": "商品説明",
+              "type": "text",
+              "bind": "product.subName",
+              "box": {
+                "x": 20,
+                "y": 70.1,
+                "w": 124,
+                "h": 6.4
+              },
+              "font": "body",
+              "size": 14,
+              "color": "onAccent",
+              "on": "accent"
+            }
+          ]
+        },
+        {
+          "id": "比較",
+          "elements": [
+            {
+              "id": "使う前の札",
+              "type": "ribbon",
+              "bind": "product.compare.before",
+              "box": {
+                "x": 164,
+                "y": 8,
+                "w": 50,
+                "h": 10
+              },
+              "notch": 3,
+              "fill": "accent",
+              "font": "strong",
+              "size": 15,
+              "color": "onAccent"
+            },
+            {
+              "id": "使った後の札",
+              "type": "ribbon",
+              "bind": "product.compare.after",
+              "box": {
+                "x": 164,
+                "y": 90,
+                "w": 60,
+                "h": 10
+              },
+              "notch": 3,
+              "fill": "main",
+              "font": "strong",
+              "size": 15,
+              "color": "onMain"
+            },
+            {
+              "id": "矢印",
+              "type": "arrow",
+              "box": {
+                "x": 250,
+                "y": 84.5,
+                "w": 14,
+                "h": 9
+              },
+              "fill": "main",
+              "direction": "down"
+            },
+            {
+              "id": "使う前の絵",
+              "type": "illustration",
+              "src": "compare",
+              "box": {
+                "x": 176,
+                "y": 22,
+                "w": 94,
+                "h": 60
+              },
+              "on": "paper",
+              "show": "before"
+            },
+            {
+              "id": "使った後の絵",
+              "type": "illustration",
+              "src": "compare",
+              "box": {
+                "x": 176,
+                "y": 104,
+                "w": 94,
+                "h": 60
+              },
+              "on": "paper",
+              "show": "after"
+            },
+            {
+              "id": "使う前の台紙",
+              "type": "rect",
+              "box": {
+                "x": 158,
+                "y": 12,
+                "w": 130,
+                "h": 72
+              },
+              "fill": "paper",
+              "panel": true
+            },
+            {
+              "id": "使った後の台紙",
+              "type": "rect",
+              "box": {
+                "x": 158,
+                "y": 94,
+                "w": 130,
+                "h": 72
+              },
+              "fill": "paper",
+              "panel": true
+            }
+          ]
+        },
+        {
+          "id": "価格",
+          "elements": [
+            {
+              "id": "価格表示",
+              "type": "price",
+              "bind": "product.price",
+              "box": {
+                "x": 20,
+                "y": 88,
+                "w": 124,
+                "h": 24
+              },
+              "font": "headline",
+              "subFont": "strong",
+              "size": 48,
+              "subSize": 0.32,
+              "color": "onMain",
+              "on": "main",
+              "inline": true
+            }
+          ]
+        },
+        {
+          "id": "特徴",
+          "elements": [
+            {
+              "id": "特徴リスト",
+              "type": "list",
+              "bind": "product.features",
+              "box": {
+                "x": 20,
+                "y": 123,
+                "w": 124,
+                "h": 38
+              },
+              "font": "strong",
+              "size": 14,
+              "color": "panelText",
+              "bullet": "main",
+              "on": "paper"
+            }
+          ]
+        },
+        {
+          "id": "注意書き",
+          "elements": [
+            {
+              "id": "注意書き文",
+              "type": "text",
+              "bind": "product.notes",
+              "box": {
+                "x": 14,
+                "y": 170,
+                "w": 274,
+                "h": 10
+              },
+              "font": "body",
+              "size": 8,
+              "color": "text",
+              "align": "left",
+              "wrap": true
+            }
+          ]
+        },
+        {
+          "id": "装飾",
+          "elements": [
+            {
+              "id": "説明の帯",
+              "type": "rect",
+              "box": {
+                "x": 18,
+                "y": 69,
+                "w": 128,
+                "h": 8.6
+              },
+              "fill": "accent",
+              "pill": true
+            },
+            {
+              "id": "価格の台紙",
+              "type": "rect",
+              "box": {
+                "x": 14,
+                "y": 84,
+                "w": 136,
+                "h": 32
+              },
+              "fill": "main",
+              "panel": true
+            },
+            {
+              "id": "特徴の台紙",
+              "type": "rect",
+              "box": {
+                "x": 14,
+                "y": 120,
+                "w": 136,
+                "h": 44
+              },
+              "fill": "paper",
+              "panel": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "standard-square",
+      "format": "sns-square",
+      "name": "定番（SNS正方形）",
+      "summary": "見出し・絵・価格を正方形にまとめる。Instagramの投稿に",
+      "focus": "全体",
+      "layers": [
+        {
+          "id": "コピー",
+          "elements": [
+            {
+              "id": "見出し帯",
+              "type": "ribbon",
+              "bind": "product.banner",
+              "box": {
+                "x": 110,
+                "y": 44,
+                "w": 860,
+                "h": 78
+              },
+              "fill": "main",
+              "font": "strong",
+              "size": 40,
+              "color": "onMain"
+            },
+            {
+              "id": "キャッチ",
+              "type": "text",
+              "bind": "product.catch",
+              "box": {
+                "x": 60,
+                "y": 140,
+                "w": 960,
+                "h": 92
+              },
+              "font": "catch",
+              "size": 96,
+              "minSize": 48,
+              "color": "catch",
+              "emph": true
+            },
+            {
+              "id": "商品名",
+              "type": "text",
+              "bind": "product.name",
+              "box": {
+                "x": 60,
+                "y": 236,
+                "w": 960,
+                "h": 128
+              },
+              "font": "headline",
+              "size": 170,
+              "minSize": 80,
+              "color": "name",
+              "emph": true
+            },
+            {
+              "id": "商品説明",
+              "type": "text",
+              "bind": "product.subName",
+              "box": {
+                "x": 240,
+                "y": 379,
+                "w": 600,
+                "h": 34
+              },
+              "font": "body",
+              "size": 30,
+              "color": "onAccent",
+              "on": "accent"
+            }
+          ]
+        },
+        {
+          "id": "価格",
+          "elements": [
+            {
+              "id": "価格表示",
+              "type": "price",
+              "bind": "product.price",
+              "box": {
+                "x": 680,
+                "y": 696,
+                "w": 330,
+                "h": 196
+              },
+              "font": "headline",
+              "subFont": "strong",
+              "size": 150,
+              "subSize": 0.3,
+              "color": "onMain",
+              "on": "main"
+            }
+          ]
+        },
+        {
+          "id": "注意書き",
+          "elements": [
+            {
+              "id": "注意書き文",
+              "type": "text",
+              "bind": "product.notes",
+              "box": {
+                "x": 40,
+                "y": 918,
+                "w": 1000,
+                "h": 38
+              },
+              "font": "body",
+              "size": 18,
+              "color": "text",
+              "align": "left",
+              "wrap": true,
+              "minSize": 14
+            }
+          ]
+        },
+        {
+          "id": "装飾",
+          "elements": [
+            {
+              "id": "特長バッジ",
+              "type": "badge",
+              "bind": "product.badge",
+              "box": {
+                "x": 800,
+                "y": 436,
+                "w": 230,
+                "h": 230
+              },
+              "fill": "main",
+              "font": "headline",
+              "size": 60,
+              "color": "onMain",
+              "allowOverlap": true
+            },
+            {
+              "id": "説明の帯",
+              "type": "rect",
+              "box": {
+                "x": 230,
+                "y": 374,
+                "w": 620,
+                "h": 44
+              },
+              "fill": "accent",
+              "pill": true
+            },
+            {
+              "id": "価格の台紙",
+              "type": "rect",
+              "box": {
+                "x": 650,
+                "y": 676,
+                "w": 390,
+                "h": 236
+              },
+              "fill": "main",
+              "panel": true
+            }
+          ]
+        },
+        {
+          "id": "イラスト",
+          "elements": [
+            {
+              "id": "商品イラスト",
+              "type": "illustration",
+              "src": "product",
+              "box": {
+                "x": 40,
+                "y": 440,
+                "w": 600,
+                "h": 370
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "big-number-square",
+      "format": "sns-square",
+      "name": "大きな数字で見せる（SNS正方形）",
+      "summary": "数字を主役に、正方形で目を止めさせる",
+      "focus": "数字",
+      "layers": [
+        {
+          "id": "コピー",
+          "elements": [
+            {
+              "id": "商品名",
+              "type": "text",
+              "bind": "product.name",
+              "box": {
+                "x": 60,
+                "y": 56,
+                "w": 960,
+                "h": 112
+              },
+              "font": "headline",
+              "size": 150,
+              "minSize": 72,
+              "color": "name",
+              "emph": true
+            },
+            {
+              "id": "商品説明",
+              "type": "text",
+              "bind": "product.subName",
+              "box": {
+                "x": 240,
+                "y": 179,
+                "w": 600,
+                "h": 34
+              },
+              "font": "body",
+              "size": 30,
+              "color": "onAccent",
+              "on": "accent"
+            }
+          ]
+        },
+        {
+          "id": "数字",
+          "elements": [
+            {
+              "id": "大きな数字",
+              "type": "number",
+              "bind": "product.highlight",
+              "box": {
+                "x": 60,
+                "y": 236,
+                "w": 960,
+                "h": 390
+              },
+              "font": "headline",
+              "subFont": "catch",
+              "size": 620,
+              "subSize": 0.2,
+              "color": "name",
+              "subColor": "catch",
+              "emph": true
+            }
+          ]
+        },
+        {
+          "id": "価格",
+          "elements": [
+            {
+              "id": "価格表示",
+              "type": "price",
+              "bind": "product.price",
+              "box": {
+                "x": 650,
+                "y": 670,
+                "w": 360,
+                "h": 222
+              },
+              "font": "headline",
+              "subFont": "strong",
+              "size": 150,
+              "subSize": 0.3,
+              "color": "onMain",
+              "on": "main"
+            }
+          ]
+        },
+        {
+          "id": "注意書き",
+          "elements": [
+            {
+              "id": "注意書き文",
+              "type": "text",
+              "bind": "product.notes",
+              "box": {
+                "x": 40,
+                "y": 918,
+                "w": 1000,
+                "h": 38
+              },
+              "font": "body",
+              "size": 18,
+              "color": "text",
+              "align": "left",
+              "wrap": true,
+              "minSize": 14
+            }
+          ]
+        },
+        {
+          "id": "装飾",
+          "elements": [
+            {
+              "id": "説明の帯",
+              "type": "rect",
+              "box": {
+                "x": 230,
+                "y": 174,
+                "w": 620,
+                "h": 44
+              },
+              "fill": "accent",
+              "pill": true
+            },
+            {
+              "id": "価格の台紙",
+              "type": "rect",
+              "box": {
+                "x": 620,
+                "y": 650,
+                "w": 420,
+                "h": 262
+              },
+              "fill": "main",
+              "panel": true
+            }
+          ]
+        },
+        {
+          "id": "イラスト",
+          "elements": [
+            {
+              "id": "商品イラスト",
+              "type": "illustration",
+              "src": "product",
+              "box": {
+                "x": 40,
+                "y": 640,
+                "w": 560,
+                "h": 270
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "standard-feed",
+      "format": "sns-portrait",
+      "name": "定番（SNS縦）",
+      "summary": "縦長の投稿に、見出し・絵・特徴・価格を上から順に",
+      "focus": "全体",
+      "layers": [
+        {
+          "id": "コピー",
+          "elements": [
+            {
+              "id": "見出し帯",
+              "type": "ribbon",
+              "bind": "product.banner",
+              "box": {
+                "x": 110,
+                "y": 44,
+                "w": 860,
+                "h": 84
+              },
+              "fill": "main",
+              "font": "strong",
+              "size": 42,
+              "color": "onMain"
+            },
+            {
+              "id": "キャッチ",
+              "type": "text",
+              "bind": "product.catch",
+              "box": {
+                "x": 60,
+                "y": 146,
+                "w": 960,
+                "h": 96
+              },
+              "font": "catch",
+              "size": 100,
+              "minSize": 50,
+              "color": "catch",
+              "emph": true
+            },
+            {
+              "id": "商品名",
+              "type": "text",
+              "bind": "product.name",
+              "box": {
+                "x": 60,
+                "y": 258,
+                "w": 960,
+                "h": 136
+              },
+              "font": "headline",
+              "size": 180,
+              "minSize": 80,
+              "color": "name",
+              "emph": true
+            },
+            {
+              "id": "商品説明",
+              "type": "text",
+              "bind": "product.subName",
+              "box": {
+                "x": 240,
+                "y": 414,
+                "w": 600,
+                "h": 34
+              },
+              "font": "body",
+              "size": 32,
+              "color": "onAccent",
+              "on": "accent"
+            }
+          ]
+        },
+        {
+          "id": "価格",
+          "elements": [
+            {
+              "id": "価格表示",
+              "type": "price",
+              "bind": "product.price",
+              "box": {
+                "x": 650,
+                "y": 928,
+                "w": 360,
+                "h": 226
+              },
+              "font": "headline",
+              "subFont": "strong",
+              "size": 160,
+              "subSize": 0.3,
+              "color": "onMain",
+              "on": "main"
+            }
+          ]
+        },
+        {
+          "id": "特徴",
+          "elements": [
+            {
+              "id": "特徴リスト",
+              "type": "list",
+              "bind": "product.features",
+              "box": {
+                "x": 70,
+                "y": 926,
+                "w": 500,
+                "h": 230
+              },
+              "font": "strong",
+              "size": 38,
+              "color": "panelText",
+              "bullet": "main",
+              "on": "paper"
+            }
+          ]
+        },
+        {
+          "id": "注意書き",
+          "elements": [
+            {
+              "id": "注意書き文",
+              "type": "text",
+              "bind": "product.notes",
+              "box": {
+                "x": 40,
+                "y": 1186,
+                "w": 1000,
+                "h": 38
+              },
+              "font": "body",
+              "size": 18,
+              "color": "text",
+              "align": "left",
+              "wrap": true,
+              "minSize": 14
+            }
+          ]
+        },
+        {
+          "id": "装飾",
+          "elements": [
+            {
+              "id": "特長バッジ",
+              "type": "badge",
+              "bind": "product.badge",
+              "box": {
+                "x": 790,
+                "y": 470,
+                "w": 250,
+                "h": 250
+              },
+              "fill": "main",
+              "font": "headline",
+              "size": 64,
+              "color": "onMain",
+              "allowOverlap": true
+            },
+            {
+              "id": "説明の帯",
+              "type": "rect",
+              "box": {
+                "x": 230,
+                "y": 408,
+                "w": 620,
+                "h": 46
+              },
+              "fill": "accent",
+              "pill": true
+            },
+            {
+              "id": "特徴の台紙",
+              "type": "rect",
+              "box": {
+                "x": 40,
+                "y": 906,
+                "w": 560,
+                "h": 270
+              },
+              "fill": "paper",
+              "panel": true
+            },
+            {
+              "id": "価格の台紙",
+              "type": "rect",
+              "box": {
+                "x": 620,
+                "y": 906,
+                "w": 420,
+                "h": 270
+              },
+              "fill": "main",
+              "panel": true
+            }
+          ]
+        },
+        {
+          "id": "イラスト",
+          "elements": [
+            {
+              "id": "商品イラスト",
+              "type": "illustration",
+              "src": "product",
+              "box": {
+                "x": 60,
+                "y": 478,
+                "w": 720,
+                "h": 410
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "formats": [
+    {
+      "id": "A4-portrait",
+      "name": "A4縦（POP）",
+      "format": {
+        "kind": "pop",
+        "size": "A4",
+        "orientation": "portrait",
+        "safeMarginMm": 5,
+        "minTextPt": 7
+      },
+      "footerTop": 258,
+      "footer": {
+        "id": "フッター",
+        "elements": [
+          {
+            "id": "店のロゴ",
+            "type": "image",
+            "src": "storeLogo",
+            "box": {
+              "x": 10,
+              "y": 262,
+              "w": 31,
+              "h": 31
+            }
+          },
+          {
+            "id": "フッター文",
+            "type": "text",
+            "bind": "store.message",
+            "box": {
+              "x": 45,
+              "y": 266,
+              "w": 70,
+              "h": 22
+            },
+            "font": "headline",
+            "size": 22,
+            "color": "footerMain",
+            "align": "left",
+            "on": "footer",
+            "lineHeight": 1.25
+          },
+          {
+            "id": "販売元",
+            "type": "text",
+            "bind": "store.seller",
+            "box": {
+              "x": 146,
+              "y": 276,
+              "w": 16,
+              "h": 5
+            },
+            "font": "body",
+            "size": 9,
+            "color": "footerText",
+            "align": "right",
+            "on": "footer"
+          },
+          {
+            "id": "会社のロゴ",
+            "type": "illustration",
+            "src": "companyLogo",
+            "box": {
+              "x": 164,
+              "y": 265,
+              "w": 34,
+              "h": 28
+            }
+          },
+          {
+            "id": "フッター地",
+            "type": "rect",
+            "box": {
+              "x": 0,
+              "y": 258,
+              "w": 210,
+              "h": 39
+            },
+            "fill": "footer"
+          }
+        ]
+      }
+    },
+    {
+      "id": "A4-landscape",
+      "name": "A4横（フリップ）",
+      "format": {
+        "kind": "flip",
+        "size": "A4",
+        "orientation": "landscape",
+        "safeMarginMm": 5,
+        "minTextPt": 7
+      },
+      "footerTop": 186,
+      "footer": {
+        "id": "フッター",
+        "elements": [
+          {
+            "id": "店のロゴ",
+            "type": "image",
+            "src": "storeLogo",
+            "box": {
+              "x": 8,
+              "y": 188,
+              "w": 20,
+              "h": 20
+            }
+          },
+          {
+            "id": "フッター文",
+            "type": "text",
+            "bind": "store.message",
+            "box": {
+              "x": 32,
+              "y": 190,
+              "w": 90,
+              "h": 16
+            },
+            "font": "headline",
+            "size": 16,
+            "color": "footerMain",
+            "align": "left",
+            "on": "footer",
+            "lineHeight": 1.25
+          },
+          {
+            "id": "販売元",
+            "type": "text",
+            "bind": "store.seller",
+            "box": {
+              "x": 226,
+              "y": 195,
+              "w": 16,
+              "h": 5
+            },
+            "font": "body",
+            "size": 8,
+            "color": "footerText",
+            "align": "right",
+            "on": "footer"
+          },
+          {
+            "id": "会社のロゴ",
+            "type": "illustration",
+            "src": "companyLogo",
+            "box": {
+              "x": 246,
+              "y": 189,
+              "w": 43,
+              "h": 19
+            }
+          },
+          {
+            "id": "フッター地",
+            "type": "rect",
+            "box": {
+              "x": 0,
+              "y": 186,
+              "w": 297,
+              "h": 24
+            },
+            "fill": "footer"
+          }
+        ]
+      }
+    },
+    {
+      "id": "sns-square",
+      "name": "SNS正方形（1080×1080）",
+      "format": {
+        "kind": "sns",
+        "unit": "px",
+        "widthPx": 1080,
+        "heightPx": 1080,
+        "safeMargin": 40,
+        "minTextPt": 14
+      },
+      "footerTop": 960,
+      "footer": {
+        "id": "フッター",
+        "elements": [
+          {
+            "id": "店のロゴ",
+            "type": "image",
+            "src": "storeLogo",
+            "box": {
+              "x": 24,
+              "y": 968,
+              "w": 88,
+              "h": 88
+            }
+          },
+          {
+            "id": "フッター文",
+            "type": "text",
+            "bind": "store.message",
+            "box": {
+              "x": 120,
+              "y": 972,
+              "w": 360,
+              "h": 62
+            },
+            "font": "headline",
+            "size": 26,
+            "color": "footerMain",
+            "align": "left",
+            "on": "footer",
+            "lineHeight": 1.25
+          },
+          {
+            "id": "販売元",
+            "type": "text",
+            "bind": "store.seller",
+            "box": {
+              "x": 780,
+              "y": 990,
+              "w": 80,
+              "h": 26
+            },
+            "font": "body",
+            "size": 18,
+            "color": "footerText",
+            "align": "right",
+            "on": "footer"
+          },
+          {
+            "id": "会社のロゴ",
+            "type": "illustration",
+            "src": "companyLogo",
+            "box": {
+              "x": 880,
+              "y": 972,
+              "w": 170,
+              "h": 76
+            }
+          },
+          {
+            "id": "フッター地",
+            "type": "rect",
+            "box": {
+              "x": 0,
+              "y": 960,
+              "w": 1080,
+              "h": 120
+            },
+            "fill": "footer"
+          }
+        ]
+      }
+    },
+    {
+      "id": "sns-portrait",
+      "name": "SNS縦（1080×1350）",
+      "format": {
+        "kind": "sns",
+        "unit": "px",
+        "widthPx": 1080,
+        "heightPx": 1350,
+        "safeMargin": 40,
+        "minTextPt": 14
+      },
+      "footerTop": 1230,
+      "footer": {
+        "id": "フッター",
+        "elements": [
+          {
+            "id": "店のロゴ",
+            "type": "image",
+            "src": "storeLogo",
+            "box": {
+              "x": 24,
+              "y": 1238,
+              "w": 88,
+              "h": 88
+            }
+          },
+          {
+            "id": "フッター文",
+            "type": "text",
+            "bind": "store.message",
+            "box": {
+              "x": 120,
+              "y": 1242,
+              "w": 360,
+              "h": 62
+            },
+            "font": "headline",
+            "size": 26,
+            "color": "footerMain",
+            "align": "left",
+            "on": "footer",
+            "lineHeight": 1.25
+          },
+          {
+            "id": "販売元",
+            "type": "text",
+            "bind": "store.seller",
+            "box": {
+              "x": 780,
+              "y": 1260,
+              "w": 80,
+              "h": 26
+            },
+            "font": "body",
+            "size": 18,
+            "color": "footerText",
+            "align": "right",
+            "on": "footer"
+          },
+          {
+            "id": "会社のロゴ",
+            "type": "illustration",
+            "src": "companyLogo",
+            "box": {
+              "x": 880,
+              "y": 1242,
+              "w": 170,
+              "h": 76
+            }
+          },
+          {
+            "id": "フッター地",
+            "type": "rect",
+            "box": {
+              "x": 0,
+              "y": 1230,
+              "w": 1080,
+              "h": 120
+            },
+            "fill": "footer"
+          }
+        ]
+      }
+    }
+  ]
+}
